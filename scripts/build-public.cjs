@@ -4,8 +4,9 @@ const fs=require('node:fs');const path=require('node:path');
 const root=path.join(__dirname,'..');
 const out=path.join(root,'public');
 
+// index.html là trang cũ (nguyên mẫu 2D). Trên web, "/" phải là app hiện tại.
 const files=[
-  'index.html','app.js','style.css','core.js',
+  'app.js','style.css','core.js',
   'demo.html','demo.js','demo-physics.js','physics.js',
   'scene.html','scene-app.js','free3d-scene.js','scene-engine.js','webgl-renderer.js','world-basis.js',
   'reference.html','reference-app.js','reference-profile.js',
@@ -38,6 +39,9 @@ if(missing.length){
   console.error('Thiếu tệp (hãy chạy "npm run build" trước rồi chạy lại):\n- '+missing.join('\n- '));
   process.exit(1);
 }
+// "/" và "/index.html" phải là Scene Studio; index.html cũ vẫn ở /legacy.html nếu cần
+fs.copyFileSync(path.join(out,'scene.html'),path.join(out,'index.html'));
+fs.copyFileSync(path.join(root,'index.html'),path.join(out,'legacy.html'));
 // Netlify/Cloudflare Pages đọc _headers: cho phép tải worker/model và cache bundle
 const headers=['/*','  Access-Control-Allow-Origin: *','','/basic-pitch.worker.js','  Cache-Control: public, max-age=31536000, immutable','','/concert-view.bundle.js','  Cache-Control: public, max-age=31536000, immutable',''].join('\n');
 fs.writeFileSync(path.join(out,'_headers'),headers);
