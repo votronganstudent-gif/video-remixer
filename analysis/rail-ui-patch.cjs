@@ -1,0 +1,5 @@
+﻿const fs=require('fs');let f='scene-app.js',s=fs.readFileSync(f,'utf8');s=s.replace("b=scene.mode==='bouncing'?SceneEngine.stateAt(scene,worldTime):(t<lead?", "b=scene.mode==='bouncing'?(t<lead?SceneEngine.launchRailState(scene,t-lead):SceneEngine.stateAt(scene,worldTime)):(t<lead?");s=s.replace("  }else{\n    for(const e of scene.events)",`  }else{
+    const begin=SceneEngine.launchRailState(scene,-lead),normalX=-begin.ty,normalY=begin.tx,railStartX=w0+(begin.x+normalX*scene.radius-camX)*scale,railStartY=h0+(begin.y+normalY*scene.radius-camY)*scale,railEndX=w0+(normalX*scene.radius-camX)*scale,railEndY=h0+(normalY*scene.radius-camY)*scale;
+    ctx.strokeStyle='#aab9cb';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(railStartX,railStartY);ctx.lineTo(railEndX,railEndY);ctx.stroke();
+    for(const e of scene.events)`);
+s=s.replace('ctx.rotate(scene.speed*t/scene.radius);',"ctx.rotate(scene.mode==='bouncing'?(t<lead?b.distance/scene.radius:scene.speed*(t-lead)/scene.radius):scene.speed*t/scene.radius);");fs.writeFileSync(f,s);

@@ -1,0 +1,19 @@
+﻿  // Experimental monophonic pitch tracking. For mixtures this is only an
+  // estimate: a loud accompaniment can be mistaken for the main melody.
+  function detectMelody(samples,sampleRate){
+    if(!samples.length||!Number.isFinite(sampleRate)||sampleRate<=0)return [];
+    const factor=Math.max(1,Math.floor(sampleRate/16000)),sr=sampleRate/factor,n=2048,hop=256,data=new Float32Array(Math.ceil(samples.length/factor));
+    for(let i=0;i<data.length;i++){let sum=0,count=0;for(let k=0;k<factor&&i*factor+k<samples.length;k++){sum+=samples[i*factor+k];count++;}data[i]=sum/count;}
+    const re=new Float64Array(n),im=new Float64Array(n),mags=new Float64Array(n/2),window=Float64Array.from({length:n},(_,i)=>.5-.5*Math.cos(2*Math.PI*i/(n-1))),frames=[];
+    function fft(){for(let i=1,j=0;i<n;i++){let bit=n>>1;for(;j&bit;bit>>=1)j^=bit;j^=bit;if(i<j){let z=re[i];re[i]=re[j];re[j]=z;z=im[i];im[i]=im[j];im[j]=z;}}for(let len=2;len<=n;len<<=1){let angle=-2*Math.PI/len,wr0=Math.cos(angle),wi0=Math.sin(angle);for(let i=0;i<n;i+=len){let wr=1,wi=0;for(let j=0;j<len/2;j++){let k=i+j,l=k+len/2,tr=wr*re[l]-wi*im[l],ti=wr*im[l]+wi*re[l],r=re[k],v=im[k];re[k]=r+tr;im[k]=v+ti;re[l]=r-tr;im[l]=v-ti;let next=wr*wr0-wi*wi0;wi=wr*wi0+wi*wr0;wr=next;}}}}
+    for(let pos=0;pos<data.length;pos+=hop){let power=0;for(let i=0;i<n;i++){let x=data[pos+i]||0;power+=x*x;re[i]=x*window[i];im[i]=0;}fft();for(let k=0;k<n/2;k++)mags[k]=Math.hypot(re[k],im[k]);
+      let best=-1,bestNote=0,second=0;
+      for(let note=57;note<=88;note++){let frequency=440*2**((note-69)/12),score=0;for(let h=1;h<=4;h++){let bin=Math.round(frequency*h*n/sr);if(bin+1>=n/2)break;let local=Math.max(mags[bin-1]||0,mags[bin]||0,mags[bin+1]||0);score+=local/(h*h);}if(score>best){second=best;best=score;bestNote=note;}else if(score>second)second=score;}
+      frames.push({time:(pos+n/2)/sr,note:power/n>1e-6?bestNote:0,confidence:best>0?Math.max(0,(best-second)/best):0});
+    }
+    // Require three consecutive frames of a new pitch; report an estimate,
+    // not a guarantee that the detected pitch belongs to the melody.
+    const events=[];let current=0,candidate=0,count=0,start=0;
+    for(const f of frames){if(f.note!==candidate){candidate=f.note;count=1;start=f.time;}else count++;if(count===3&&candidate!==current){current=candidate;if(current)events.push({time:+Math.max(0,start).toFixed(3),note:current,confidence:+f.confidence.toFixed(3)});}}
+    return events;
+  }

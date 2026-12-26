@@ -1,0 +1,21 @@
+﻿  // Spectral flux: compare short-time spectra after a Hann window. This detects
+  // acoustic attacks, not melody notes; mixed tracks may contain other instruments.
+  function detect(samples,sampleRate){
+    if(!samples.length||!Number.isFinite(sampleRate)||sampleRate<=0)return [];
+    const factor=Math.max(1,Math.floor(sampleRate/16000)),sr=sampleRate/factor,n=1024,hop=256;
+    const data=new Float32Array(Math.ceil(samples.length/factor));
+    for(let i=0;i<data.length;i++){let sum=0,count=0;for(let k=0;k<factor&&i*factor+k<samples.length;k++){sum+=samples[i*factor+k];count++;}data[i]=sum/count;}
+    const re=new Float64Array(n),im=new Float64Array(n),previous=new Float64Array(n/2),window=Float64Array.from({length:n},(_,i)=>.5-.5*Math.cos(2*Math.PI*i/(n-1))),flux=[];
+    function fft(){
+      for(let i=1,j=0;i<n;i++){let bit=n>>1;for(;j&bit;bit>>=1)j^=bit;j^=bit;if(i<j){let z=re[i];re[i]=re[j];re[j]=z;z=im[i];im[i]=im[j];im[j]=z;}}
+      for(let len=2;len<=n;len<<=1){const angle=-2*Math.PI/len,wr0=Math.cos(angle),wi0=Math.sin(angle);for(let i=0;i<n;i+=len){let wr=1,wi=0;for(let j=0;j<len/2;j++){const k=i+j,l=k+len/2,tr=wr*re[l]-wi*im[l],ti=wr*im[l]+wi*re[l],r=re[k],v=im[k];re[k]=r+tr;im[k]=v+ti;re[l]=r-tr;im[l]=v-ti;const next=wr*wr0-wi*wi0;wi=wr*wi0+wi*wr0;wr=next;}}}
+    }
+    for(let pos=0;pos<data.length;pos+=hop){for(let i=0;i<n;i++){re[i]=(data[pos+i]||0)*window[i];im[i]=0;}fft();let sum=0;
+      for(let k=1;k<n/2;k++){let f=k*sr/n;if(f<100||f>5000)continue;const mag=Math.log1p(Math.hypot(re[k],im[k]));sum+=Math.max(0,mag-previous[k]);previous[k]=mag;}
+      flux.push(sum);
+    }
+    const candidates=[];for(let i=1;i<flux.length-1;i++){const local=flux.slice(Math.max(0,i-16),Math.min(flux.length,i+17)).sort((a,b)=>a-b),median=local[Math.floor(local.length/2)]||0;
+      if(flux[i]>1.5&&flux[i]>median*1.5&&flux[i]>=flux[i-1]&&flux[i]>flux[i+1])candidates.push({index:i,score:flux[i]});}
+    const picked=[];for(const c of candidates.sort((a,b)=>b.score-a.score))if(picked.every(x=>Math.abs(x.index-c.index)*hop/sr>=.12))picked.push(c);
+    return picked.sort((a,b)=>a.index-b.index).map(c=>+Math.max(0,(c.index*hop)/sr).toFixed(3));
+  }

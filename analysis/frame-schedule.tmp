@@ -1,0 +1,9 @@
+﻿  // Regular frames plus exact impact frames, with WebM's millisecond timebase
+  // taken into account so no two frames receive the same encoded timestamp.
+  function frameSchedule(duration,events,fps=60){
+    if(!Number.isFinite(duration)||duration<=0||!Number.isFinite(fps)||fps<=0||fps>120||!Array.isArray(events))throw Error('Thông số lịch khung hình không hợp lệ.');
+    const count=Math.ceil(duration*fps),end=count/fps,frames=Array.from({length:count},(_,i)=>i/fps);
+    for(const t of events){if(!Number.isFinite(t)||t<0||t>=end)throw Error('Thời điểm chạm nằm ngoài video.');const index=Math.round(t*fps);if(index<frames.length&&Math.round(frames[index]*1000)===Math.round(t*1000))frames[index]=t;else frames.push(t);}
+    frames.sort((a,b)=>a-b);for(let i=1;i<frames.length;i++)if(Math.round(frames[i]*1000)<=Math.round(frames[i-1]*1000))throw Error('Hai khung quá gần để lưu chính xác trong WebM.');
+    return {times:frames,duration:end};
+  }

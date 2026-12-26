@@ -1,0 +1,6 @@
+{
+  "comparisons": 80808,
+  "mismatches": 0,
+  "examples": [],
+  "warning": "Fixed-z ballistic motion, rendered prism chords and numeric tolerance; expected joins within 2 ms are excluded."
+}

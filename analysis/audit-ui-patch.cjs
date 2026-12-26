@@ -1,0 +1,9 @@
+﻿const fs=require('fs');let f='scene-app.js',s=fs.readFileSync(f,'utf8');s=s.replace("$('download').replaceChildren();}","$('download').replaceChildren();$('audit').textContent='';}");s=s.replace("canvas.captureStream(30)","canvas.captureStream(60)");
+s=s.replace("const firstScene=lead+scene.events[0].time,viewStart=", "const audit=SceneEngine.frameAudit(scene.events,lead),firstScene=lead+scene.events[0].time,viewStart=");
+s=s.replace("let t=viewStart+(ac.currentTime-start)*rate;draw(Math.max(0,t));if(t>=viewEnd+.1)","let t=viewStart+(ac.currentTime-start)*rate;draw(Math.max(0,t));if(t>=viewStart)audit.observe(t);if(t>=viewEnd+.1)");
+const needle="    if(recorder){await new Promise(resolve=>{recorder.onstop=resolve;recorder.stop()});";
+const extra=`    const measured=audit.result(viewStart,viewEnd),worst=measured.maxAbsDelta*1000,gap=measured.largestGap*1000;
+    $('audit').textContent=measured.rows.length?'Đã đối chiếu '+measured.rows.length+' mốc với '+measured.frames+' khung hình canvas. Sai lệch khung gần nhất lớn nhất: '+worst.toFixed(1)+' ms; khoảng cách khung lớn nhất: '+gap.toFixed(1)+' ms. Đây là thời gian vẽ, chưa đo âm thanh hay frame sau khi mã hóa.':'Không có sự kiện nào trong đoạn xem.';
+    if(record&&measured.rows.length){const csv=['note,audio_seconds,collision_scene_seconds,nearest_canvas_seconds,delta_milliseconds',...measured.rows.map(r=>[r.index+1,offsets[r.index].toFixed(6),r.time.toFixed(6),r.frameTime===null?'':r.frameTime.toFixed(6),r.delta===null?'':(r.delta*1000).toFixed(3)].join(','))].join('\\n');const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));const link=document.createElement('a');link.href=url;link.download='bao-cao-khung-hinh.csv';link.textContent='Tải báo cáo khung hình';$('download').append(link,document.createElement('br'));}
+`;
+if(!s.includes(needle))throw Error('needle missing');s=s.replace(needle,extra+needle);fs.writeFileSync(f,s);

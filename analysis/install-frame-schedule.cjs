@@ -1,0 +1,1 @@
+﻿const fs=require('fs');let f='scene-engine.js',s=fs.readFileSync(f,'utf8'),i=s.indexOf('  // Audit animation frame times');if(i<0)throw Error('marker');s=s.slice(0,i)+fs.readFileSync('analysis/frame-schedule.tmp','utf8')+'\n'+s.slice(i);s=s.replace('launchRailState,frameAudit,compareAudio}', 'launchRailState,frameAudit,compareAudio,frameSchedule}');fs.writeFileSync(f,s);

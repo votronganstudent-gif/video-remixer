@@ -1,0 +1,25 @@
+﻿  // Descending pinball layout: each physical impact determines the outgoing
+  // velocity via a stationary surface normal and a coefficient of restitution.
+  function planNatural(times,opts={}){
+    const gravity=opts.gravity??9.81,radius=opts.radius??.12,targetSpeed=opts.targetSpeed??6,halfLength=.15;
+    if(![gravity,radius,targetSpeed].every(Number.isFinite)||gravity<=0||radius<=0||targetSpeed<=0)throw Error('Thông số vật lý không hợp lệ.');
+    if(!Array.isArray(times)||!times.length||times.some((t,i)=>!Number.isFinite(t)||t<=0||(i>0&&t-times[i-1]<.08)))throw Error('Mốc va chạm phải tăng dần và cách nhau ít nhất 0,08 giây.');
+    const initial={x:0,y:0,vx:2.5,vy:-1.1},speed=Math.hypot(initial.vx,initial.vy),events=[];
+    let x=0,y=0,vx=initial.vx,vy=initial.vy,last=0;
+    for(let i=0;i<times.length;i++){
+      const time=times[i],dt=time-last;x+=vx*dt;y+=vy*dt+.5*gravity*dt*dt;vy+=gravity*dt;last=time;
+      const incoming=Math.hypot(vx,vy),dirY=.35,dirX=(i%2?-1:1)*Math.sqrt(1-dirY*dirY),dot=vx*dirX+vy*dirY;
+      const outgoingSpeed=Math.min(incoming,Math.max(targetSpeed,dot+1e-6)),outX=outgoingSpeed*dirX,outY=outgoingSpeed*dirY;
+      const dx=vx-outX,dy=vy-outY,distance=Math.hypot(dx,dy);if(distance<1e-7)throw Error('Không xác định được mặt va chạm cho nốt '+(i+1)+'.');
+      const nx=dx/distance,ny=dy/distance,approach=vx*nx+vy*ny,restitution=-(outX*nx+outY*ny)/approach;
+      if(!(approach>0)||restitution < -1e-7||restitution>1+1e-7)throw Error('Nốt '+(i+1)+' cần va chạm không khả thi.');
+      events.push({index:i,time,x,y,preVx:vx,preVy:vy,postVx:outX,vy:outY,nx,ny,restitution:Math.max(0,Math.min(1,restitution)),surfaceX:x+nx*radius,surfaceY:y+ny*radius,halfLength,kind:'bounce'});vx=outX;vy=outY;
+    }
+    const scene={gravity,radius,initial,events},conflicts=[],endTime=opts.endTime??times.at(-1);
+    if(!Number.isFinite(endTime)||endTime<times.at(-1))throw Error('Thời điểm kết thúc không hợp lệ.');
+    for(let i=0;i<=events.length;i++){
+      const a=i?events[i-1]:{time:0,x:0,y:0,vy:initial.vy,postVx:initial.vx},end=i<events.length?events[i].time:endTime,duration=end-a.time;if(duration<=0)continue;
+      for(const p of events){let dt=sweepSegment(scene,a,duration,p);if(dt!==null)conflicts.push({segment:i,obstacle:p.index,time:a.time+dt});}
+    }
+    return {mode:'bouncing',gravity,radius,speed,initial,events,conflicts};
+  }

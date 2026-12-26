@@ -1,0 +1,1 @@
+﻿const fs=require('fs');const f='scene-engine.js';let s=fs.readFileSync(f,'utf8');const i=s.indexOf('  // Spectral flux:');if(i<0)throw Error('marker missing');s=s.slice(0,i)+fs.readFileSync('analysis/compare-audio.tmp','utf8')+'\n'+s.slice(i);s=s.replace('launchRailState,frameAudit}', 'launchRailState,frameAudit,compareAudio}');fs.writeFileSync(f,s);

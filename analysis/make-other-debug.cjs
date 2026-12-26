@@ -1,0 +1,1 @@
+﻿const fs=require('fs');let s=fs.readFileSync('analysis/ai-mix-debug.cjs','utf8').replace('mix.wav','stem-other.wav').replace('mix-notes.json','other-notes.json').replace('ai-mix-track-output.json','ai-other-track-output.json');fs.writeFileSync('analysis/ai-other-debug.cjs',s);

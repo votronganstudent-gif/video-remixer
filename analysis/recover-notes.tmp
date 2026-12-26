@@ -1,0 +1,10 @@
+﻿// Recover possible repeated lead notes missed by the transcription model.
+// An onset is added only when the next selected pitch has a strong new
+// frequency-specific attack; this is still evidence, not instrument separation.
+function recoverRepeatedOnsets(selected,attacks,samples,sampleRate,options={}){
+  if(!samples||!Number.isFinite(sampleRate)||sampleRate<=0)return selected;
+  const window=Math.max(32,Math.round(sampleRate*.08)),maxGap=options.maxGap??.8,threshold=options.ratio??2.5;
+  function amplitude(time,pitch){let start=Math.round(time*sampleRate);if(start<0||start+window>samples.length)return 0;let frequency=440*Math.pow(2,(pitch-69)/12),omega=2*Math.PI*frequency/sampleRate,coeff=2*Math.cos(omega),q1=0,q2=0;for(let i=0;i<window;i++){let w=.5-.5*Math.cos(2*Math.PI*i/(window-1)),q=(samples[start+i]||0)*w+coeff*q1-q2;q2=q1;q1=q;}return Math.sqrt(Math.max(0,q1*q1+q2*q2-coeff*q1*q2))/(window/2);}
+  const recovered=[];for(const t of attacks){if(!Number.isFinite(t)||selected.some(n=>Math.abs(n.time-t)<.08))continue;const previous=[...selected].reverse().find(n=>n.time<t),next=selected.find(n=>n.time>t);if(!previous||!next||next.time-t>maxGap||t-previous.time<.08)continue;const before=amplitude(t-.1,next.pitch),after=amplitude(t+.015,next.pitch);if(after>.006&&after/(before+.001)>=threshold)recovered.push({time:t,pitch:next.pitch,amplitude:after,inferred:true});}
+  return [...selected,...recovered].sort((a,b)=>a.time-b.time);
+}

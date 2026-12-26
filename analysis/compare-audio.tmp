@@ -1,0 +1,21 @@
+﻿  // Compare a short source waveform with the audio decoded from the WebM.
+  // `expected` is where referenceStart should occur in the encoded media.
+  function compareAudio(source,sourceRate,encoded,encodedRate,referenceStart,expected){
+    if(!source||!encoded||![sourceRate,encodedRate,referenceStart,expected].every(Number.isFinite)||sourceRate<=0||encodedRate<=0||referenceStart<0||expected<0)throw Error('Dữ liệu kiểm tra âm thanh không hợp lệ.');
+    const sr=8000,length=Math.floor(Math.min(.5,source.length/sourceRate-referenceStart)*sr);
+    if(length<800)throw Error('Đoạn nhạc quá ngắn để kiểm tra.');
+    const original=new Float32Array(length);let originalPower=0;
+    for(let i=0;i<length;i++){const x=source[Math.floor((referenceStart+i/sr)*sourceRate)]||0;original[i]=x;originalPower+=x*x;}
+    if(originalPower<1e-7)throw Error('Đoạn dùng để so sánh quá yên lặng.');
+    const encodedCount=Math.floor(encoded.length/encodedRate*sr),out=new Float32Array(encodedCount);
+    for(let i=0;i<encodedCount;i++)out[i]=encoded[Math.floor(i/sr*encodedRate)]||0;
+    const lower=Math.max(0,Math.round((expected-.5)*sr)),upper=Math.min(out.length-length,Math.round((expected+.5)*sr));
+    if(upper<lower)throw Error('Không đủ âm thanh đã mã hóa để đối chiếu.');
+    let power=0;for(let i=0;i<length;i++)power+=out[lower+i]*out[lower+i];let best=-Infinity,bestAt=lower;
+    for(let pos=lower;pos<=upper;pos++){
+      if(power>1e-9){let cross=0;for(let i=0;i<length;i++)cross+=original[i]*out[pos+i];const score=cross/Math.sqrt(originalPower*power);if(score>best){best=score;bestAt=pos;}}
+      if(pos<upper)power+=out[pos+length]*out[pos+length]-out[pos]*out[pos];
+    }
+    if(!Number.isFinite(best))throw Error('Không tìm thấy tín hiệu phù hợp trong bản xuất.');
+    return {sourceTime:referenceStart,expectedTime:expected,actualTime:bestAt/sr,offset:bestAt/sr-expected,correlation:best};
+  }

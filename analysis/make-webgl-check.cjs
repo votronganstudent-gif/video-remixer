@@ -1,0 +1,1 @@
+﻿const fs=require('fs');let s=fs.readFileSync('analysis/oblique-check.cjs','utf8');s=s.replace("console.log('STATUS',await val", "console.log('WEBGL',await val(\"({enabled:!!renderer3d,selected:document.querySelector('#camera').value})\"));console.log('STATUS',await val").replace('analysis/oblique-ui.png','analysis/webgl-ui.png');fs.writeFileSync('analysis/webgl-check.cjs',s);

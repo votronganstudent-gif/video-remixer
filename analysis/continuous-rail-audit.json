@@ -1,0 +1,6 @@
+{
+  "sweeps": 30044,
+  "unexpected": 0,
+  "findings": [],
+  "warning": "Continuous ball-vs-straight-prism sweeps in the centre plane; curved rails are approximated by chords. Guided-ball-vs-other-rail and rail-vs-rail checks still use sampling; this is not a complete 3D collision proof."
+}

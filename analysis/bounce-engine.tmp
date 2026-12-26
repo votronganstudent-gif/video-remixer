@@ -1,0 +1,32 @@
+﻿  // Plan a chain of frictionless elastic impacts against static finite surfaces.
+  // Positions and surface normals are derived from target contact times.
+  function planBouncing(times,opts={}){
+    if(!Array.isArray(times)||!times.length||times.some((t,i)=>!Number.isFinite(t)||t<=0||(i>0&&t-times[i-1]<.08)))throw Error('Mốc va chạm phải tăng dần và cách nhau ít nhất 0,08 giây.');
+    const gravity=opts.gravity??9.81,radius=opts.radius??.12,amplitude=opts.amplitude??.16,halfLength=.15;
+    if(![gravity,radius,amplitude].every(Number.isFinite)||gravity<=0||radius<=0||amplitude<0)throw Error('Thông số vật lý không hợp lệ.');
+    const heights=times.map((_,i)=>amplitude*Math.sin(i*.7));
+    const points=[{time:0,y:0},...times.map((time,i)=>({time,y:heights[i]}))];
+    let needed=0;for(let i=0;i<points.length-1;i++){const a=points[i],b=points[i+1],dt=b.time-a.time,v=(b.y-a.y-.5*gravity*dt*dt)/dt;needed=Math.max(needed,v*v-2*gravity*a.y);}
+    const speed=Math.max(4,Math.sqrt(Math.max(0,needed)+2*gravity*amplitude)+.75);
+    const first=points[1],vFirst=(first.y-.5*gravity*first.time**2)/first.time;
+    let x=0,y=0,t=0,vy=vFirst,vx=Math.sqrt(speed*speed-vy*vy);const initial={x,y,vy,vx},events=[];
+    for(let i=0;i<times.length;i++){
+      const dt=times[i]-t;x+=vx*dt;y+=vy*dt+.5*gravity*dt*dt;vy+=gravity*dt;t=times[i];
+      const next=points[i+2],nextDt=next?next.time-t:(i>0?times[i]-times[i-1]:.5);
+      const outgoingVy=next?(next.y-y-.5*gravity*nextDt*nextDt)/nextDt:-Math.abs(vy);
+      const magnitude2=vx*vx+vy*vy;if(outgoingVy*outgoingVy>=magnitude2)throw Error('Không tìm được quỹ đạo đàn hồi với mốc hiện tại.');
+      const outgoingVx=Math.sqrt(magnitude2-outgoingVy*outgoingVy),dx=vx-outgoingVx,dy=vy-outgoingVy,d=Math.hypot(dx,dy);
+      if(d<1e-7)throw Error('Không tạo được bề mặt va chạm cho một mốc nhạc.');
+      const nx=dx/d,ny=dy/d;events.push({index:i,time:t,x,y,preVx:vx,preVy:vy,postVx:outgoingVx,vy:outgoingVy,nx,ny,surfaceX:x+nx*radius,surfaceY:y+ny*radius,halfLength,kind:'bounce'});
+      vx=outgoingVx;vy=outgoingVy;
+    }
+    // Check face contacts over every flight, including surfaces intended for other notes.
+    const conflicts=[];for(let i=0;i<events.length;i++){
+      const a=i?events[i-1]:{time:0,x:0,y:0,vy:initial.vy,postVx:initial.vx},b=events[i],dur=b.time-a.time;
+      for(const p of events){if(p.index===i)continue;const A=.5*gravity*p.ny,B=a.postVx*p.nx+a.vy*p.ny,C=(a.x-p.surfaceX)*p.nx+(a.y-p.surfaceY)*p.ny+radius;let roots=[];
+        if(Math.abs(A)<1e-10){if(Math.abs(B)>1e-10)roots=[-C/B];}else{let disc=B*B-4*A*C;if(disc>=0){let q=Math.sqrt(disc);roots=[(-B-q)/(2*A),(-B+q)/(2*A)];}}
+        for(const dt of roots){if(dt<=1e-6||dt>=dur-1e-6)continue;const normalVelocity=a.postVx*p.nx+(a.vy+gravity*dt)*p.ny;if(normalVelocity<=0)continue;const px=a.x+a.postVx*dt,py=a.y+a.vy*dt+.5*gravity*dt*dt,along=-(px-p.surfaceX)*p.ny+(py-p.surfaceY)*p.nx;if(Math.abs(along)<=halfLength+radius)conflicts.push({segment:i,obstacle:p.index,time:a.time+dt});}
+      }
+    }
+    return {mode:'bouncing',gravity,radius,speed,initial,events,conflicts};
+  }

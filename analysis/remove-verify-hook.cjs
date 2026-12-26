@@ -1,0 +1,1 @@
+﻿const fs=require('fs'),f='scene-app.js';let s=fs.readFileSync(f,'utf8');s=s.replace("if(new URLSearchParams(location.search).has('verify')){window.__verifyNotes=notes;window.__verifyAttacks=attacks;window.__verifyMono=mono.getChannelData(0).slice();}\n    ", '');fs.writeFileSync(f,s);

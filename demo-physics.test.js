@@ -1,0 +1,3 @@
+﻿const {test}=require('node:test');const assert=require('node:assert/strict');const {simulate,stateAt}=require('./demo-physics');
+test('impacts match analytic motion and reverse only wall-normal velocity',()=>{let s=simulate();for(const e of s.events){let before=stateAt(s,e.time-1e-8),after=stateAt(s,e.time+1e-8);assert.ok(Math.abs(before.x-e.x)<1e-6);assert.ok(Math.abs(after.x-e.x)<1e-6);assert.ok(Math.abs(before.y-e.y)<1e-6);assert.ok(Math.abs(after.vy-before.vy)<1e-6);assert.equal(after.vx,-before.vx);}});
+test('gravity evolves vertical velocity continuously',()=>{let s=simulate();for(let t of [0,.2,1,2,3]){let p=stateAt(s,t);assert.ok(Math.abs(p.y-0.5*s.gravity*t*t)<1e-9);assert.ok(Math.abs(p.vy-s.gravity*t)<1e-9);}});

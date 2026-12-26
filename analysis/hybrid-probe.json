@@ -1,0 +1,22 @@
+{
+  "warning": "Experimental planar replan. Continuous ballistic sweeps and conservative guided bounds use rendered rail chords; numerical approximations and unchecked 3D aspects remain.",
+  "events": 140,
+  "rails": 7,
+  "railFailures": [],
+  "conflicts": [],
+  "continuousRailSweeps": 30044,
+  "sampledRailPenetrations": [],
+  "sampledRailPenetrationCount": 0,
+  "extraSampledContacts": [],
+  "extraSampledContactCount": 0,
+  "maxImpactSpeed": 7.741708576840546,
+  "railAfter": [
+    30,
+    60,
+    62,
+    64,
+    68,
+    80,
+    111
+  ]
+}

@@ -1,0 +1,8 @@
+﻿const {test}=require('node:test'),assert=require('node:assert/strict'),{sweepSegment}=require('./scene-engine');
+const scene={gravity:1,radius:.1};
+test('detects approach to front and back of a finite key',()=>{const p={surfaceX:1,surfaceY:0,nx:1,ny:0,halfLength:1};let a={x:0,y:-.405,postVx:1,vy:0};let hit=sweepSegment(scene,a,1.5,p);assert.ok(Math.abs(hit-.9)<1e-7);let b={x:2,y:-.405,postVx:-1,vy:0};hit=sweepSegment(scene,b,1.5,p);assert.ok(Math.abs(hit-.9)<1e-7);});
+test('detects a collision with the rounded end without crossing the face',()=>{const p={surfaceX:1,surfaceY:0,nx:1,ny:0,halfLength:.2};const a={x:0,y:-.165,postVx:1,vy:0};let hit=sweepSegment(scene,a,1.2,p);assert.notEqual(hit,null);assert.ok(hit<1);});
+test('clear flight misses the entire key',()=>{const p={surfaceX:1,surfaceY:0,nx:1,ny:0,halfLength:.2};const a={x:0,y:2,postVx:1,vy:0};assert.equal(sweepSegment(scene,a,1.2,p),null);});
+test('thick key is hit at its back before its front plane',()=>{const p={surfaceX:1,surfaceY:0,nx:1,ny:0,halfLength:1},a={x:2,y:-.405,postVx:-1,vy:0};const front=sweepSegment(scene,a,1.5,p),solid=require('./scene-engine').sweepKey(scene,a,1.5,p,.07);assert.ok(Math.abs(front-.9)<1e-7);assert.ok(Math.abs(solid-.83)<1e-7);});
+test('returns first corner contact rather than a later penetration',()=>{const p={surfaceX:-.8592269229702652,surfaceY:1.0142468379344791,nx:-.7448474854358006,ny:.6672347588667462,halfLength:.15},a={x:-1.073883192613721,y:.2870185647625476,postVx:.4745254968293011,vy:.7329496566671878},hit=require('./scene-engine').sweepKey({gravity:9.81,radius:.12},a,.5,p,.07);assert.ok(Math.abs(hit-.25181639904214)<1e-7);});
+

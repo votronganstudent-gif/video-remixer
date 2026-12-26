@@ -1,0 +1,3 @@
+import {setBackend} from '@tensorflow/tfjs';
+﻿import {BasicPitch,outputToNotesPoly,noteFramesToTime} from '@spotify/basic-pitch';
+self.onmessage=async(event)=>{try{await setBackend("cpu");const model=new BasicPitch(new URL('/model/model.json',self.location.origin).href),frames=[],onsets=[];await model.evaluateModel(new Float32Array(event.data.samples),(f,o)=>{frames.push(...f);onsets.push(...o);},p=>self.postMessage({type:'progress',progress:p}));const notes=noteFramesToTime(outputToNotesPoly(frames,onsets,.3,.3,6));self.postMessage({type:'result',notes});}catch(err){self.postMessage({type:'error',message:err&&err.message?err.message:String(err)});}};

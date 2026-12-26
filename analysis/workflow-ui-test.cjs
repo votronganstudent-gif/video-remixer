@@ -1,0 +1,15 @@
+const {spawn}=require('node:child_process');
+(async()=>{const chrome=spawn('C:/Program Files/Google/Chrome/Application/chrome.exe',['--headless','--autoplay-policy=no-user-gesture-required','--disable-gpu','--no-sandbox','--remote-debugging-port=9243','--user-data-dir=D:/VideoProjects/video-remixer/analysis/workflow-test-profile','about:blank'],{stdio:'ignore'});try{let pages;for(let i=0;i<100;i++){try{pages=await(await fetch('http://127.0.0.1:9243/json')).json();break}catch{await new Promise(r=>setTimeout(r,100))}}const ws=new WebSocket(pages[0].webSocketDebuggerUrl);await new Promise(r=>ws.onopen=r);let id=0,wait=new Map();ws.onmessage=({data})=>{let m=JSON.parse(data);if(wait.has(m.id)){let [ok,no]=wait.get(m.id);wait.delete(m.id);m.error?no(m.error):ok(m.result)}};const cmd=(method,params={})=>new Promise((ok,no)=>{let n=++id;wait.set(n,[ok,no]);ws.send(JSON.stringify({id:n,method,params}));});async function val(expression){let x=await cmd('Runtime.evaluate',{expression,awaitPromise:true,returnByValue:true});if(x.exceptionDetails)throw Error(JSON.stringify(x.exceptionDetails));return x.result.value}await cmd('Page.enable');await cmd('Page.navigate',{url:'http://127.0.0.1:3000/scene.html'});await new Promise(r=>setTimeout(r,1000));await val("document.querySelector('#example').click();new Promise(r=>setTimeout(r,300))");let report=await val(`(async()=>{
+  const file=document.querySelector('#file'), times=document.querySelector('#times');
+  document.querySelector('#mark-start').click(); await new Promise(r=>setTimeout(r,100));
+  const markingLocked=file.disabled&&document.querySelector('#example').disabled;
+  document.querySelector('#mark-stop').click();
+  const markingUnlocked=!file.disabled&&!document.querySelector('#example').disabled;
+  let release; const Original=window.OfflineAudioContext;
+  window.OfflineAudioContext=class {createBufferSource(){return {connect(){},start(){}}} get destination(){return {}} startRendering(){return new Promise(r=>release=r)}};
+  document.querySelector('#analyze-ai').click();await new Promise(r=>setTimeout(r,10));document.querySelector('#cancel-ai').click();release({getChannelData(){return new Float32Array(100)}});await new Promise(r=>setTimeout(r,30));
+  const cancelled=document.querySelector('#status').textContent.includes('Đã hủy')&&!document.querySelector('#analyze-ai').disabled;window.OfflineAudioContext=Original;
+  const dt=new DataTransfer();dt.items.add(new File(['x'],'new.mp3',{type:'audio/mpeg'}));file.files=dt.files;file.dispatchEvent(new Event('change'));
+  return {markingLocked,markingUnlocked,cancelled,cleared:!times.value&&document.querySelector('#build').disabled&&document.querySelector('#play').disabled&&document.querySelector('#mark-start').disabled,reference:!!document.querySelector('.workflow a[href="/reference.html"]')};
+})()`);console.log(JSON.stringify(report));if(Object.values(report).some(v=>!v))throw Error('Workflow validation failed');ws.close()}finally{chrome.kill()}})().catch(e=>{console.error(e);process.exitCode=1});
+

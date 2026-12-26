@@ -1,0 +1,538 @@
+[
+  {
+    "frames": 30,
+    "background": [
+      145,
+      113,
+      107
+    ],
+    "backgroundConfidence": 1,
+    "ball": {
+      "x": 0.4888888888888889,
+      "y": 0.496875,
+      "radius": 0.06111111111111111,
+      "color": [
+        182,
+        27,
+        5
+      ],
+      "support": 1
+    },
+    "warning": "Phép đo trong ảnh; không suy ra chiều sâu, va chạm, gia tốc hay quy tắc vật lý.",
+    "source": "Sample1.mp4",
+    "aspectRatio": 0.5625,
+    "rules": {
+      "coverage": 1,
+      "contacts": [
+        {
+          "time": 4.54399998,
+          "turn": true,
+          "flash": false,
+          "onset": true,
+          "side": -1,
+          "extent": 20
+        },
+        {
+          "time": 5.06899998,
+          "turn": false,
+          "flash": true,
+          "onset": true,
+          "side": 1,
+          "extent": 18
+        },
+        {
+          "time": 5.29399998,
+          "turn": true,
+          "flash": false,
+          "onset": true,
+          "side": -1,
+          "extent": 20
+        },
+        {
+          "time": 5.51899998,
+          "turn": true,
+          "flash": false,
+          "onset": true,
+          "side": 1,
+          "extent": 20
+        },
+        {
+          "time": 5.66899998,
+          "turn": true,
+          "flash": false,
+          "onset": true,
+          "side": -1,
+          "extent": 20
+        },
+        {
+          "time": 26.64033319,
+          "turn": true,
+          "flash": true,
+          "onset": true,
+          "side": -1,
+          "extent": 11
+        },
+        {
+          "time": 27.76533319,
+          "turn": true,
+          "flash": false,
+          "onset": true,
+          "side": -1,
+          "extent": 20
+        },
+        {
+          "time": 48.50433307,
+          "turn": false,
+          "flash": true,
+          "onset": true,
+          "side": 1,
+          "extent": 20
+        },
+        {
+          "time": 48.65433307,
+          "turn": false,
+          "flash": true,
+          "onset": true,
+          "side": -1,
+          "extent": 16
+        },
+        {
+          "time": 49.02933307,
+          "turn": true,
+          "flash": false,
+          "onset": true,
+          "side": 1,
+          "extent": 20
+        },
+        {
+          "time": 49.40433307,
+          "turn": true,
+          "flash": false,
+          "onset": true,
+          "side": -1,
+          "extent": 20
+        }
+      ],
+      "steps": 72,
+      "turns": [
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "side": -1,
+      "drop": 0.18285714285714286,
+      "half": 0.20345454545454544,
+      "railGap": 0.64,
+      "spread": 0.08333333333333333,
+      "zoom": 255,
+      "ball": {
+        "x": 0.4888888888888889,
+        "y": 0.496875,
+        "radius": 0.06111111111111111,
+        "color": [
+          182,
+          27,
+          5
+        ],
+        "support": 1
+      }
+    }
+  },
+  {
+    "frames": 30,
+    "background": [
+      23,
+      19,
+      22
+    ],
+    "backgroundConfidence": 1,
+    "ball": {
+      "x": 0.4222222222222222,
+      "y": 0.521875,
+      "radius": 0.05,
+      "color": [
+        140.5,
+        207,
+        188.5
+      ],
+      "support": 1
+    },
+    "warning": "Phép đo trong ảnh; không suy ra chiều sâu, va chạm, gia tốc hay quy tắc vật lý.",
+    "source": "Sample2.mp4",
+    "aspectRatio": 0.5625,
+    "rules": {
+      "coverage": 1,
+      "contacts": [
+        {
+          "time": 1.068388785,
+          "turn": true,
+          "flash": false,
+          "onset": true,
+          "side": -1,
+          "extent": 1
+        },
+        {
+          "time": 1.61247566625,
+          "turn": true,
+          "flash": false,
+          "onset": true,
+          "side": -1,
+          "extent": 8
+        },
+        {
+          "time": 1.9587127725000002,
+          "turn": true,
+          "flash": false,
+          "onset": true,
+          "side": 1
+        },
+        {
+          "time": 3.600865905,
+          "turn": false,
+          "flash": true,
+          "onset": true,
+          "side": -1,
+          "extent": 13
+        },
+        {
+          "time": 3.9471030112500003,
+          "turn": true,
+          "flash": false,
+          "onset": true,
+          "side": -1
+        },
+        {
+          "time": 4.24387767375,
+          "turn": false,
+          "flash": true,
+          "onset": true,
+          "side": 1,
+          "extent": 16
+        },
+        {
+          "time": 4.59011478,
+          "turn": true,
+          "flash": false,
+          "onset": true,
+          "side": 1,
+          "extent": 10
+        },
+        {
+          "time": 4.837426998750001,
+          "turn": true,
+          "flash": false,
+          "onset": true,
+          "side": -1,
+          "extent": 20
+        },
+        {
+          "time": 6.400440221250001,
+          "turn": false,
+          "flash": true,
+          "onset": true,
+          "side": -1,
+          "extent": 9
+        },
+        {
+          "time": 6.598289996250001,
+          "turn": true,
+          "flash": false,
+          "onset": true,
+          "side": -1
+        },
+        {
+          "time": 6.845602215,
+          "turn": true,
+          "flash": false,
+          "onset": true,
+          "side": 1
+        }
+      ],
+      "steps": 90,
+      "turns": [
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "side": 1,
+      "drop": 0.19333333333333333,
+      "half": 0.19799999999999998,
+      "railGap": 0.7073129456250001,
+      "spread": 0.07222222222222222,
+      "zoom": 240.00000000000003,
+      "ball": {
+        "x": 0.4222222222222222,
+        "y": 0.521875,
+        "radius": 0.05,
+        "color": [
+          140.5,
+          207,
+          188.5
+        ],
+        "support": 1
+      }
+    }
+  },
+  {
+    "frames": 30,
+    "background": [
+      88,
+      104,
+      104
+    ],
+    "backgroundConfidence": 1,
+    "ball": {
+      "x": 0.5,
+      "y": 0.515625,
+      "radius": 0.05,
+      "color": [
+        227,
+        182,
+        10
+      ],
+      "support": 1
+    },
+    "warning": "Phép đo trong ảnh; không suy ra chiều sâu, va chạm, gia tốc hay quy tắc vật lý.",
+    "source": "Sample3.mp4",
+    "aspectRatio": 0.5625,
+    "rules": {
+      "coverage": 1,
+      "contacts": [
+        {
+          "time": 3.8009999999999997,
+          "turn": true,
+          "flash": true,
+          "onset": true,
+          "side": -1,
+          "extent": 20
+        },
+        {
+          "time": 3.9509999999999996,
+          "turn": false,
+          "flash": true,
+          "onset": true,
+          "side": 1,
+          "extent": 19
+        },
+        {
+          "time": 4.101,
+          "turn": true,
+          "flash": false,
+          "onset": true,
+          "side": 1,
+          "extent": 20
+        },
+        {
+          "time": 4.401,
+          "turn": true,
+          "flash": false,
+          "onset": true,
+          "side": -1,
+          "extent": 10
+        },
+        {
+          "time": 4.551,
+          "turn": true,
+          "flash": true,
+          "onset": true,
+          "side": 1,
+          "extent": 20
+        },
+        {
+          "time": 4.701,
+          "turn": false,
+          "flash": true,
+          "onset": true,
+          "side": -1,
+          "extent": 20
+        },
+        {
+          "time": 4.851,
+          "turn": false,
+          "flash": true,
+          "onset": true,
+          "side": 1,
+          "extent": 20
+        },
+        {
+          "time": 5.226,
+          "turn": true,
+          "flash": true,
+          "onset": true,
+          "side": 1,
+          "extent": 20
+        },
+        {
+          "time": 22.927999999999997,
+          "turn": true,
+          "flash": true,
+          "onset": true,
+          "side": -1,
+          "extent": 20
+        },
+        {
+          "time": 23.078,
+          "turn": false,
+          "flash": true,
+          "onset": true,
+          "side": 1,
+          "extent": 19
+        },
+        {
+          "time": 23.378,
+          "turn": false,
+          "flash": true,
+          "onset": true,
+          "side": 1,
+          "extent": 20
+        },
+        {
+          "time": 23.677999999999997,
+          "turn": false,
+          "flash": true,
+          "onset": true,
+          "side": -1,
+          "extent": 20
+        },
+        {
+          "time": 23.977999999999998,
+          "turn": false,
+          "flash": true,
+          "onset": true,
+          "side": -1,
+          "extent": 20
+        },
+        {
+          "time": 24.278,
+          "turn": false,
+          "flash": true,
+          "onset": true,
+          "side": 1,
+          "extent": 20
+        },
+        {
+          "time": 24.578,
+          "turn": true,
+          "flash": true,
+          "onset": true,
+          "side": 1,
+          "extent": 12
+        },
+        {
+          "time": 41.38400000000001,
+          "turn": false,
+          "flash": true,
+          "onset": true,
+          "side": 1,
+          "extent": 17
+        },
+        {
+          "time": 41.684000000000005,
+          "turn": false,
+          "flash": true,
+          "onset": true,
+          "side": 1,
+          "extent": 20
+        },
+        {
+          "time": 41.909000000000006,
+          "turn": true,
+          "flash": false,
+          "onset": true,
+          "side": -1,
+          "extent": 20
+        },
+        {
+          "time": 42.434000000000005,
+          "turn": false,
+          "flash": true,
+          "onset": true,
+          "side": -1,
+          "extent": 20
+        },
+        {
+          "time": 43.034000000000006,
+          "turn": false,
+          "flash": true,
+          "onset": true,
+          "side": -1,
+          "extent": 20
+        },
+        {
+          "time": 43.184000000000005,
+          "turn": true,
+          "flash": true,
+          "onset": false,
+          "side": -1,
+          "extent": 16
+        },
+        {
+          "time": 43.409000000000006,
+          "turn": false,
+          "flash": true,
+          "onset": true,
+          "side": 1,
+          "extent": 20
+        }
+      ],
+      "steps": 90,
+      "turns": [
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "side": 1,
+      "drop": 0.19333333333333333,
+      "half": 0.23,
+      "railGap": 0.6599999999999938,
+      "spread": 0.1,
+      "zoom": 240.00000000000003,
+      "ball": {
+        "x": 0.5,
+        "y": 0.515625,
+        "radius": 0.05,
+        "color": [
+          227,
+          182,
+          10
+        ],
+        "support": 1
+      }
+    }
+  }
+]

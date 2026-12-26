@@ -1,0 +1,1491 @@
+{
+  "notes": [
+    {
+      "pitchMidi": 50,
+      "amplitude": 0.3538409434258938,
+      "startTimeSeconds": 11.82537641723356,
+      "durationSeconds": 0.09287981859410444
+    },
+    {
+      "pitchMidi": 69,
+      "amplitude": 0.3604571421941121,
+      "startTimeSeconds": 11.813766439909298,
+      "durationSeconds": 0.10448979591836682
+    },
+    {
+      "pitchMidi": 43,
+      "amplitude": 0.5293880767292447,
+      "startTimeSeconds": 11.813766439909298,
+      "durationSeconds": 0.10448979591836682
+    },
+    {
+      "pitchMidi": 67,
+      "amplitude": 0.43366492688655855,
+      "startTimeSeconds": 11.767326530612246,
+      "durationSeconds": 0.11609977324262921
+    },
+    {
+      "pitchMidi": 43,
+      "amplitude": 0.5940251416630216,
+      "startTimeSeconds": 11.70927664399093,
+      "durationSeconds": 0.10448979591836682
+    },
+    {
+      "pitchMidi": 31,
+      "amplitude": 0.3217293458680312,
+      "startTimeSeconds": 11.70927664399093,
+      "durationSeconds": 0.13931972789115576
+    },
+    {
+      "pitchMidi": 50,
+      "amplitude": 0.3037390031597831,
+      "startTimeSeconds": 11.697666666666667,
+      "durationSeconds": 0.12770975056689338
+    },
+    {
+      "pitchMidi": 67,
+      "amplitude": 0.5679843851498195,
+      "startTimeSeconds": 11.686056689342404,
+      "durationSeconds": 0.08126984126984205
+    },
+    {
+      "pitchMidi": 43,
+      "amplitude": 0.590798944234848,
+      "startTimeSeconds": 11.5931768707483,
+      "durationSeconds": 0.11609977324263099
+    },
+    {
+      "pitchMidi": 67,
+      "amplitude": 0.3029411754437855,
+      "startTimeSeconds": 11.523517006802722,
+      "durationSeconds": 0.16253968253968232
+    },
+    {
+      "pitchMidi": 47,
+      "amplitude": 0.6005761075664211,
+      "startTimeSeconds": 11.488687074829933,
+      "durationSeconds": 0.42956916099773146
+    },
+    {
+      "pitchMidi": 43,
+      "amplitude": 0.6498887340227762,
+      "startTimeSeconds": 11.488687074829933,
+      "durationSeconds": 0.10448979591836682
+    },
+    {
+      "pitchMidi": 43,
+      "amplitude": 0.6381199285387993,
+      "startTimeSeconds": 11.395807256235829,
+      "durationSeconds": 0.09287981859410444
+    },
+    {
+      "pitchMidi": 47,
+      "amplitude": 0.7096670545064486,
+      "startTimeSeconds": 11.337757369614513,
+      "durationSeconds": 0.15092970521541993
+    },
+    {
+      "pitchMidi": 43,
+      "amplitude": 0.5277093989508492,
+      "startTimeSeconds": 11.314537414965987,
+      "durationSeconds": 0.08126984126984205
+    },
+    {
+      "pitchMidi": 55,
+      "amplitude": 0.2955352483051164,
+      "startTimeSeconds": 11.244877551020409,
+      "durationSeconds": 0.16253968253968232
+    },
+    {
+      "pitchMidi": 47,
+      "amplitude": 0.6710373494360182,
+      "startTimeSeconds": 11.233267573696146,
+      "durationSeconds": 0.10448979591836682
+    },
+    {
+      "pitchMidi": 43,
+      "amplitude": 0.5050417866025653,
+      "startTimeSeconds": 11.233267573696146,
+      "durationSeconds": 0.08126984126984027
+    },
+    {
+      "pitchMidi": 50,
+      "amplitude": 0.5010475831873277,
+      "startTimeSeconds": 11.047507936507937,
+      "durationSeconds": 0.19736961451247126
+    },
+    {
+      "pitchMidi": 38,
+      "amplitude": 0.4665772517522176,
+      "startTimeSeconds": 11.012678004535148,
+      "durationSeconds": 0.13931972789115576
+    },
+    {
+      "pitchMidi": 38,
+      "amplitude": 0.5759917870163918,
+      "startTimeSeconds": 10.919798185941044,
+      "durationSeconds": 0.09287981859410444
+    },
+    {
+      "pitchMidi": 50,
+      "amplitude": 0.523288967517706,
+      "startTimeSeconds": 10.896578231292517,
+      "durationSeconds": 0.15092970521541993
+    },
+    {
+      "pitchMidi": 47,
+      "amplitude": 0.40894153383043075,
+      "startTimeSeconds": 10.850138321995466,
+      "durationSeconds": 0.10448979591836682
+    },
+    {
+      "pitchMidi": 50,
+      "amplitude": 0.538903996348381,
+      "startTimeSeconds": 10.803698412698413,
+      "durationSeconds": 0.09287981859410444
+    },
+    {
+      "pitchMidi": 38,
+      "amplitude": 0.5875221848487854,
+      "startTimeSeconds": 10.803698412698413,
+      "durationSeconds": 0.11609977324263099
+    },
+    {
+      "pitchMidi": 62,
+      "amplitude": 0.32641049325466154,
+      "startTimeSeconds": 10.79208843537415,
+      "durationSeconds": 0.11609977324263099
+    },
+    {
+      "pitchMidi": 50,
+      "amplitude": 0.2896057292819023,
+      "startTimeSeconds": 10.710818594104309,
+      "durationSeconds": 0.09287981859410444
+    },
+    {
+      "pitchMidi": 47,
+      "amplitude": 0.695398551367578,
+      "startTimeSeconds": 10.362519274376417,
+      "durationSeconds": 0.48761904761904873
+    },
+    {
+      "pitchMidi": 43,
+      "amplitude": 0.483578218256726,
+      "startTimeSeconds": 10.362519274376417,
+      "durationSeconds": 0.3947392290249443
+    },
+    {
+      "pitchMidi": 31,
+      "amplitude": 0.44117531631932116,
+      "startTimeSeconds": 10.362519274376417,
+      "durationSeconds": 0.38312925170068013
+    },
+    {
+      "pitchMidi": 47,
+      "amplitude": 0.7413552006085714,
+      "startTimeSeconds": 10.223199546485262,
+      "durationSeconds": 0.13931972789115576
+    },
+    {
+      "pitchMidi": 67,
+      "amplitude": 0.38466891646385193,
+      "startTimeSeconds": 10.118709750566895,
+      "durationSeconds": 0.10448979591836682
+    },
+    {
+      "pitchMidi": 43,
+      "amplitude": 0.5711061188152858,
+      "startTimeSeconds": 10.118709750566895,
+      "durationSeconds": 0.2438095238095226
+    },
+    {
+      "pitchMidi": 47,
+      "amplitude": 0.7109940012296041,
+      "startTimeSeconds": 10.049049886621315,
+      "durationSeconds": 0.17414965986394648
+    },
+    {
+      "pitchMidi": 67,
+      "amplitude": 0.40531925559043885,
+      "startTimeSeconds": 10.002609977324264,
+      "durationSeconds": 0.11609977324263099
+    },
+    {
+      "pitchMidi": 67,
+      "amplitude": 0.49141329526901245,
+      "startTimeSeconds": 9.931666213151926,
+      "durationSeconds": 0.07094376417233761
+    },
+    {
+      "pitchMidi": 47,
+      "amplitude": 0.7039020603353326,
+      "startTimeSeconds": 9.931666213151926,
+      "durationSeconds": 0.11738367346938894
+    },
+    {
+      "pitchMidi": 43,
+      "amplitude": 0.6232113308376737,
+      "startTimeSeconds": 9.920056235827664,
+      "durationSeconds": 0.19865351473923099
+    },
+    {
+      "pitchMidi": 50,
+      "amplitude": 0.5005712568759918,
+      "startTimeSeconds": 9.815566439909297,
+      "durationSeconds": 0.16382358276644027
+    },
+    {
+      "pitchMidi": 38,
+      "amplitude": 0.45848850905895233,
+      "startTimeSeconds": 9.769126530612244,
+      "durationSeconds": 0.11609977324263099
+    },
+    {
+      "pitchMidi": 66,
+      "amplitude": 0.4013795875585996,
+      "startTimeSeconds": 9.722686621315193,
+      "durationSeconds": 0.15092970521541993
+    },
+    {
+      "pitchMidi": 50,
+      "amplitude": 0.632508248090744,
+      "startTimeSeconds": 9.699466666666666,
+      "durationSeconds": 0.11609977324263099
+    },
+    {
+      "pitchMidi": 38,
+      "amplitude": 0.5778560290733973,
+      "startTimeSeconds": 9.629806802721088,
+      "durationSeconds": 0.13931972789115576
+    },
+    {
+      "pitchMidi": 50,
+      "amplitude": 0.6182846890555488,
+      "startTimeSeconds": 9.5949768707483,
+      "durationSeconds": 0.10448979591836682
+    },
+    {
+      "pitchMidi": 66,
+      "amplitude": 0.512961759017064,
+      "startTimeSeconds": 9.571756916099773,
+      "durationSeconds": 0.15092970521541993
+    },
+    {
+      "pitchMidi": 66,
+      "amplitude": 0.5439884918076652,
+      "startTimeSeconds": 9.490487074829932,
+      "durationSeconds": 0.08126984126984027
+    },
+    {
+      "pitchMidi": 50,
+      "amplitude": 0.6538338661193848,
+      "startTimeSeconds": 9.490487074829932,
+      "durationSeconds": 0.10448979591836682
+    },
+    {
+      "pitchMidi": 38,
+      "amplitude": 0.4905147093992967,
+      "startTimeSeconds": 9.478877097505668,
+      "durationSeconds": 0.15092970521541993
+    },
+    {
+      "pitchMidi": 48,
+      "amplitude": 0.5155706629157066,
+      "startTimeSeconds": 9.327947392290248,
+      "durationSeconds": 0.13931972789115754
+    },
+    {
+      "pitchMidi": 33,
+      "amplitude": 0.3279327086426995,
+      "startTimeSeconds": 9.281507482993197,
+      "durationSeconds": 0.12770975056689338
+    },
+    {
+      "pitchMidi": 69,
+      "amplitude": 0.4393525038446699,
+      "startTimeSeconds": 9.269897505668935,
+      "durationSeconds": 0.08126984126984027
+    },
+    {
+      "pitchMidi": 45,
+      "amplitude": 0.3735132298686288,
+      "startTimeSeconds": 9.269897505668935,
+      "durationSeconds": 0.12770975056689338
+    },
+    {
+      "pitchMidi": 36,
+      "amplitude": 0.4181203097105026,
+      "startTimeSeconds": 9.200237641723355,
+      "durationSeconds": 0.11609977324263099
+    },
+    {
+      "pitchMidi": 48,
+      "amplitude": 0.6325487068721226,
+      "startTimeSeconds": 9.165407709750566,
+      "durationSeconds": 0.16253968253968232
+    },
+    {
+      "pitchMidi": 69,
+      "amplitude": 0.5375067532062531,
+      "startTimeSeconds": 9.153797732426304,
+      "durationSeconds": 0.11609977324263099
+    },
+    {
+      "pitchMidi": 69,
+      "amplitude": 0.6189089549912347,
+      "startTimeSeconds": 9.049307936507937,
+      "durationSeconds": 0.10448979591836682
+    },
+    {
+      "pitchMidi": 48,
+      "amplitude": 0.5396051108837128,
+      "startTimeSeconds": 9.049307936507937,
+      "durationSeconds": 0.11609977324262921
+    },
+    {
+      "pitchMidi": 45,
+      "amplitude": 0.30095551359026057,
+      "startTimeSeconds": 9.049307936507937,
+      "durationSeconds": 0.2205895691609978
+    },
+    {
+      "pitchMidi": 36,
+      "amplitude": 0.5253529612507138,
+      "startTimeSeconds": 9.037697959183673,
+      "durationSeconds": 0.16253968253968232
+    },
+    {
+      "pitchMidi": 52,
+      "amplitude": 0.4452746609846751,
+      "startTimeSeconds": 8.968038095238095,
+      "durationSeconds": 0.10448979591836682
+    },
+    {
+      "pitchMidi": 48,
+      "amplitude": 0.2875812990324838,
+      "startTimeSeconds": 8.968038095238095,
+      "durationSeconds": 0.08126984126984205
+    },
+    {
+      "pitchMidi": 36,
+      "amplitude": 0.6014306470751762,
+      "startTimeSeconds": 8.944818140589568,
+      "durationSeconds": 0.09287981859410444
+    },
+    {
+      "pitchMidi": 36,
+      "amplitude": 0.7202834933996201,
+      "startTimeSeconds": 8.851938321995464,
+      "durationSeconds": 0.09287981859410444
+    },
+    {
+      "pitchMidi": 52,
+      "amplitude": 0.6086535503466924,
+      "startTimeSeconds": 8.828718367346939,
+      "durationSeconds": 0.13931972789115576
+    },
+    {
+      "pitchMidi": 43,
+      "amplitude": 0.3647598607672585,
+      "startTimeSeconds": 8.770668480725623,
+      "durationSeconds": 0.20897959183673365
+    },
+    {
+      "pitchMidi": 52,
+      "amplitude": 0.679931746588813,
+      "startTimeSeconds": 8.72422857142857,
+      "durationSeconds": 0.1044897959183686
+    },
+    {
+      "pitchMidi": 64,
+      "amplitude": 0.4259799708213125,
+      "startTimeSeconds": 8.608128798185941,
+      "durationSeconds": 0.32507936507936463
+    },
+    {
+      "pitchMidi": 52,
+      "amplitude": 0.714573860168457,
+      "startTimeSeconds": 8.608128798185941,
+      "durationSeconds": 0.11609977324262921
+    },
+    {
+      "pitchMidi": 48,
+      "amplitude": 0.2974898002364419,
+      "startTimeSeconds": 8.608128798185941,
+      "durationSeconds": 0.12770975056689338
+    },
+    {
+      "pitchMidi": 36,
+      "amplitude": 0.6890827187082984,
+      "startTimeSeconds": 8.596518820861677,
+      "durationSeconds": 0.25541950113378675
+    },
+    {
+      "pitchMidi": 52,
+      "amplitude": 0.5179206345762525,
+      "startTimeSeconds": 8.526858956916099,
+      "durationSeconds": 0.08126984126984205
+    },
+    {
+      "pitchMidi": 62,
+      "amplitude": 0.641896516084671,
+      "startTimeSeconds": 8.433979138321995,
+      "durationSeconds": 0.18575963718820887
+    },
+    {
+      "pitchMidi": 52,
+      "amplitude": 0.34021646678447726,
+      "startTimeSeconds": 8.41075918367347,
+      "durationSeconds": 0.11609977324262921
+    },
+    {
+      "pitchMidi": 40,
+      "amplitude": 0.38081165552139284,
+      "startTimeSeconds": 8.41075918367347,
+      "durationSeconds": 0.11609977324262921
+    },
+    {
+      "pitchMidi": 62,
+      "amplitude": 0.7398024068938361,
+      "startTimeSeconds": 8.224999546485261,
+      "durationSeconds": 0.20897959183673365
+    },
+    {
+      "pitchMidi": 52,
+      "amplitude": 0.38196920121417327,
+      "startTimeSeconds": 8.166949659863945,
+      "durationSeconds": 0.19736961451247126
+    },
+    {
+      "pitchMidi": 40,
+      "amplitude": 0.5266165790103731,
+      "startTimeSeconds": 8.166949659863945,
+      "durationSeconds": 0.24380952380952436
+    },
+    {
+      "pitchMidi": 62,
+      "amplitude": 0.7435826744352069,
+      "startTimeSeconds": 8.143729705215419,
+      "durationSeconds": 0.08126984126984205
+    },
+    {
+      "pitchMidi": 52,
+      "amplitude": 0.41853192779752946,
+      "startTimeSeconds": 7.8638063492063495,
+      "durationSeconds": 0.30314331065759603
+    },
+    {
+      "pitchMidi": 40,
+      "amplitude": 0.6640981170866225,
+      "startTimeSeconds": 7.8638063492063495,
+      "durationSeconds": 0.30314331065759603
+    },
+    {
+      "pitchMidi": 68,
+      "amplitude": 0.3088387506348746,
+      "startTimeSeconds": 7.747706575963719,
+      "durationSeconds": 0.08126984126984116
+    },
+    {
+      "pitchMidi": 40,
+      "amplitude": 0.6702336192131042,
+      "startTimeSeconds": 7.747706575963719,
+      "durationSeconds": 0.1160997732426301
+    },
+    {
+      "pitchMidi": 52,
+      "amplitude": 0.5498909733512185,
+      "startTimeSeconds": 7.736096598639456,
+      "durationSeconds": 0.12770975056689338
+    },
+    {
+      "pitchMidi": 64,
+      "amplitude": 0.5879553639888764,
+      "startTimeSeconds": 7.724486621315193,
+      "durationSeconds": 0.27992335600907037
+    },
+    {
+      "pitchMidi": 52,
+      "amplitude": 0.4922602981328964,
+      "startTimeSeconds": 7.619996825396825,
+      "durationSeconds": 0.11609977324263099
+    },
+    {
+      "pitchMidi": 40,
+      "amplitude": 0.6411191324392954,
+      "startTimeSeconds": 7.538726984126984,
+      "durationSeconds": 0.20897959183673542
+    },
+    {
+      "pitchMidi": 67,
+      "amplitude": 0.45000291532940334,
+      "startTimeSeconds": 7.480677097505669,
+      "durationSeconds": 0.10448979591836682
+    },
+    {
+      "pitchMidi": 40,
+      "amplitude": 0.660532261644091,
+      "startTimeSeconds": 7.457457142857143,
+      "durationSeconds": 0.08126984126984116
+    },
+    {
+      "pitchMidi": 67,
+      "amplitude": 0.5742724008030362,
+      "startTimeSeconds": 7.376187301587302,
+      "durationSeconds": 0.10448979591836771
+    },
+    {
+      "pitchMidi": 67,
+      "amplitude": 0.6168580310685294,
+      "startTimeSeconds": 7.2949174603174605,
+      "durationSeconds": 0.08126984126984116
+    },
+    {
+      "pitchMidi": 52,
+      "amplitude": 0.4409801225577082,
+      "startTimeSeconds": 7.2949174603174605,
+      "durationSeconds": 0.32507936507936463
+    },
+    {
+      "pitchMidi": 40,
+      "amplitude": 0.6006169127566474,
+      "startTimeSeconds": 7.2949174603174605,
+      "durationSeconds": 0.16253968253968232
+    },
+    {
+      "pitchMidi": 51,
+      "amplitude": 0.4516534019600261,
+      "startTimeSeconds": 7.120767800453515,
+      "durationSeconds": 0.12770975056689338
+    },
+    {
+      "pitchMidi": 35,
+      "amplitude": 0.5387217725316683,
+      "startTimeSeconds": 7.120767800453515,
+      "durationSeconds": 0.13931972789115665
+    },
+    {
+      "pitchMidi": 69,
+      "amplitude": 0.590328162908554,
+      "startTimeSeconds": 7.074327891156463,
+      "durationSeconds": 0.2321995464852611
+    },
+    {
+      "pitchMidi": 63,
+      "amplitude": 0.30588383600115776,
+      "startTimeSeconds": 7.039497959183674,
+      "durationSeconds": 0.09287981859410444
+    },
+    {
+      "pitchMidi": 71,
+      "amplitude": 0.49708379805088043,
+      "startTimeSeconds": 6.981448072562358,
+      "durationSeconds": 0.09287981859410444
+    },
+    {
+      "pitchMidi": 51,
+      "amplitude": 0.5072732730345293,
+      "startTimeSeconds": 6.865348299319728,
+      "durationSeconds": 0.25541950113378675
+    },
+    {
+      "pitchMidi": 35,
+      "amplitude": 0.5182114189321344,
+      "startTimeSeconds": 6.865348299319728,
+      "durationSeconds": 0.25541950113378675
+    },
+    {
+      "pitchMidi": 71,
+      "amplitude": 0.6785192315777143,
+      "startTimeSeconds": 6.842128344671202,
+      "durationSeconds": 0.13931972789115665
+    },
+    {
+      "pitchMidi": 35,
+      "amplitude": 0.624645557668474,
+      "startTimeSeconds": 6.656368707482994,
+      "durationSeconds": 0.20897959183673454
+    },
+    {
+      "pitchMidi": 51,
+      "amplitude": 0.4641340610228087,
+      "startTimeSeconds": 6.64475873015873,
+      "durationSeconds": 0.2205895691609978
+    },
+    {
+      "pitchMidi": 72,
+      "amplitude": 0.5603956925241571,
+      "startTimeSeconds": 6.621538775510205,
+      "durationSeconds": 0.22058956916099692
+    },
+    {
+      "pitchMidi": 35,
+      "amplitude": 0.5753839910030365,
+      "startTimeSeconds": 6.563488888888889,
+      "durationSeconds": 0.09287981859410444
+    },
+    {
+      "pitchMidi": 71,
+      "amplitude": 0.5253792007764181,
+      "startTimeSeconds": 6.517048979591837,
+      "durationSeconds": 0.10448979591836771
+    },
+    {
+      "pitchMidi": 51,
+      "amplitude": 0.5803801166383844,
+      "startTimeSeconds": 6.4241691609977325,
+      "durationSeconds": 0.2205895691609978
+    },
+    {
+      "pitchMidi": 71,
+      "amplitude": 0.6678856346342299,
+      "startTimeSeconds": 6.412559183673469,
+      "durationSeconds": 0.10448979591836771
+    },
+    {
+      "pitchMidi": 35,
+      "amplitude": 0.6158451804747949,
+      "startTimeSeconds": 6.412559183673469,
+      "durationSeconds": 0.15092970521541993
+    },
+    {
+      "pitchMidi": 51,
+      "amplitude": 0.6130002290010452,
+      "startTimeSeconds": 6.331289342403628,
+      "durationSeconds": 0.09287981859410444
+    },
+    {
+      "pitchMidi": 35,
+      "amplitude": 0.6058039516210556,
+      "startTimeSeconds": 6.226799546485261,
+      "durationSeconds": 0.18575963718820798
+    },
+    {
+      "pitchMidi": 51,
+      "amplitude": 0.6320998152097066,
+      "startTimeSeconds": 6.1571396825396825,
+      "durationSeconds": 0.1741496598639456
+    },
+    {
+      "pitchMidi": 35,
+      "amplitude": 0.7221065511306127,
+      "startTimeSeconds": 6.087479818594105,
+      "durationSeconds": 0.13931972789115665
+    },
+    {
+      "pitchMidi": 71,
+      "amplitude": 0.4154910147190094,
+      "startTimeSeconds": 6.075869841269841,
+      "durationSeconds": 0.08126984126984116
+    },
+    {
+      "pitchMidi": 51,
+      "amplitude": 0.6304802213396344,
+      "startTimeSeconds": 6.075869841269841,
+      "durationSeconds": 0.08126984126984116
+    },
+    {
+      "pitchMidi": 35,
+      "amplitude": 0.6460583880543709,
+      "startTimeSeconds": 5.9946,
+      "durationSeconds": 0.09287981859410444
+    },
+    {
+      "pitchMidi": 71,
+      "amplitude": 0.5068807788193226,
+      "startTimeSeconds": 5.982990022675737,
+      "durationSeconds": 0.09287981859410444
+    },
+    {
+      "pitchMidi": 47,
+      "amplitude": 0.2850824170990994,
+      "startTimeSeconds": 5.982990022675737,
+      "durationSeconds": 0.2205895691609978
+    },
+    {
+      "pitchMidi": 51,
+      "amplitude": 0.6220263176494174,
+      "startTimeSeconds": 5.9713800453514745,
+      "durationSeconds": 0.10448979591836682
+    },
+    {
+      "pitchMidi": 35,
+      "amplitude": 0.26851728558540344,
+      "startTimeSeconds": 5.900436281179138,
+      "durationSeconds": 0.09416371882086239
+    },
+    {
+      "pitchMidi": 50,
+      "amplitude": 0.5025542091440272,
+      "startTimeSeconds": 5.645016780045351,
+      "durationSeconds": 0.31346938775510225
+    },
+    {
+      "pitchMidi": 62,
+      "amplitude": 0.609445913978245,
+      "startTimeSeconds": 5.540526984126984,
+      "durationSeconds": 0.26702947845805003
+    },
+    {
+      "pitchMidi": 50,
+      "amplitude": 0.5246284140480889,
+      "startTimeSeconds": 5.540526984126984,
+      "durationSeconds": 0.10448979591836682
+    },
+    {
+      "pitchMidi": 62,
+      "amplitude": 0.3659004796118963,
+      "startTimeSeconds": 5.29671746031746,
+      "durationSeconds": 0.24380952380952436
+    },
+    {
+      "pitchMidi": 62,
+      "amplitude": 0.545713946223259,
+      "startTimeSeconds": 5.157397732426304,
+      "durationSeconds": 0.13931972789115576
+    },
+    {
+      "pitchMidi": 38,
+      "amplitude": 0.4893303345888853,
+      "startTimeSeconds": 5.145787755102041,
+      "durationSeconds": 0.37151927437641685
+    },
+    {
+      "pitchMidi": 50,
+      "amplitude": 0.5843005196468251,
+      "startTimeSeconds": 5.110957823129252,
+      "durationSeconds": 0.42956916099773235
+    },
+    {
+      "pitchMidi": 50,
+      "amplitude": 0.5022287249565125,
+      "startTimeSeconds": 4.994858049886621,
+      "durationSeconds": 0.11609977324263099
+    },
+    {
+      "pitchMidi": 66,
+      "amplitude": 0.4353437146970204,
+      "startTimeSeconds": 4.901978231292516,
+      "durationSeconds": 0.1625396825396832
+    },
+    {
+      "pitchMidi": 50,
+      "amplitude": 0.5622833913022821,
+      "startTimeSeconds": 4.8671482993197275,
+      "durationSeconds": 0.12770975056689338
+    },
+    {
+      "pitchMidi": 38,
+      "amplitude": 0.6024434839685758,
+      "startTimeSeconds": 4.8671482993197275,
+      "durationSeconds": 0.2786394557823133
+    },
+    {
+      "pitchMidi": 50,
+      "amplitude": 0.5608882818903241,
+      "startTimeSeconds": 4.785878458049886,
+      "durationSeconds": 0.08126984126984116
+    },
+    {
+      "pitchMidi": 66,
+      "amplitude": 0.4769182652235031,
+      "startTimeSeconds": 4.739438548752834,
+      "durationSeconds": 0.16253968253968232
+    },
+    {
+      "pitchMidi": 66,
+      "amplitude": 0.5865090233939034,
+      "startTimeSeconds": 4.658168707482993,
+      "durationSeconds": 0.08126984126984116
+    },
+    {
+      "pitchMidi": 50,
+      "amplitude": 0.5828726318749514,
+      "startTimeSeconds": 4.658168707482993,
+      "durationSeconds": 0.12770975056689338
+    },
+    {
+      "pitchMidi": 38,
+      "amplitude": 0.6207148498959012,
+      "startTimeSeconds": 4.658168707482993,
+      "durationSeconds": 0.20897959183673454
+    },
+    {
+      "pitchMidi": 67,
+      "amplitude": 0.5524268954992294,
+      "startTimeSeconds": 4.542068934240363,
+      "durationSeconds": 0.1160997732426301
+    },
+    {
+      "pitchMidi": 49,
+      "amplitude": 0.4264127314090729,
+      "startTimeSeconds": 4.460799092970522,
+      "durationSeconds": 0.12770975056689338
+    },
+    {
+      "pitchMidi": 69,
+      "amplitude": 0.3785629911082132,
+      "startTimeSeconds": 4.437579138321995,
+      "durationSeconds": 0.08126984126984116
+    },
+    {
+      "pitchMidi": 67,
+      "amplitude": 0.6640182316303254,
+      "startTimeSeconds": 4.425969160997732,
+      "durationSeconds": 0.11609977324263099
+    },
+    {
+      "pitchMidi": 49,
+      "amplitude": 0.47828366568214015,
+      "startTimeSeconds": 4.240209523809524,
+      "durationSeconds": 0.2205895691609978
+    },
+    {
+      "pitchMidi": 69,
+      "amplitude": 0.6800462603569031,
+      "startTimeSeconds": 4.228599546485261,
+      "durationSeconds": 0.20897959183673454
+    },
+    {
+      "pitchMidi": 45,
+      "amplitude": 0.27076455801725385,
+      "startTimeSeconds": 4.216989569160997,
+      "durationSeconds": 0.11609977324263099
+    },
+    {
+      "pitchMidi": 71,
+      "amplitude": 0.5601973295211792,
+      "startTimeSeconds": 4.089279818594104,
+      "durationSeconds": 0.11609977324263099
+    },
+    {
+      "pitchMidi": 52,
+      "amplitude": 0.4574901024500529,
+      "startTimeSeconds": 4.008009977324263,
+      "durationSeconds": 0.1741496598639456
+    },
+    {
+      "pitchMidi": 49,
+      "amplitude": 0.4895707845687866,
+      "startTimeSeconds": 4.008009977324263,
+      "durationSeconds": 0.2321995464852611
+    },
+    {
+      "pitchMidi": 71,
+      "amplitude": 0.6959288045763969,
+      "startTimeSeconds": 3.9963999999999995,
+      "durationSeconds": 0.09287981859410444
+    },
+    {
+      "pitchMidi": 69,
+      "amplitude": 0.478503233856625,
+      "startTimeSeconds": 3.9602861678004535,
+      "durationSeconds": 0.0941637188208615
+    },
+    {
+      "pitchMidi": 33,
+      "amplitude": 0.34727996351226925,
+      "startTimeSeconds": 3.844186394557823,
+      "durationSeconds": 0.7211024943310655
+    },
+    {
+      "pitchMidi": 49,
+      "amplitude": 0.5627634718137629,
+      "startTimeSeconds": 3.820966439909297,
+      "durationSeconds": 0.18704353741496593
+    },
+    {
+      "pitchMidi": 45,
+      "amplitude": 0.3876781846795763,
+      "startTimeSeconds": 3.809356462585034,
+      "durationSeconds": 0.16253968253968232
+    },
+    {
+      "pitchMidi": 69,
+      "amplitude": 0.6498384177684784,
+      "startTimeSeconds": 3.7977464852607707,
+      "durationSeconds": 0.16253968253968276
+    },
+    {
+      "pitchMidi": 49,
+      "amplitude": 0.5792828031948635,
+      "startTimeSeconds": 3.7396965986394557,
+      "durationSeconds": 0.08126984126984116
+    },
+    {
+      "pitchMidi": 49,
+      "amplitude": 0.6219258734158107,
+      "startTimeSeconds": 3.6584267573696145,
+      "durationSeconds": 0.08126984126984116
+    },
+    {
+      "pitchMidi": 45,
+      "amplitude": 0.3931733767191569,
+      "startTimeSeconds": 3.6352068027210884,
+      "durationSeconds": 0.1741496598639456
+    },
+    {
+      "pitchMidi": 49,
+      "amplitude": 0.6343289528574262,
+      "startTimeSeconds": 3.577156916099773,
+      "durationSeconds": 0.0812698412698416
+    },
+    {
+      "pitchMidi": 69,
+      "amplitude": 0.33262463212013244,
+      "startTimeSeconds": 3.56554693877551,
+      "durationSeconds": 0.23219954648526064
+    },
+    {
+      "pitchMidi": 45,
+      "amplitude": 0.4468206639091174,
+      "startTimeSeconds": 3.4958870748299318,
+      "durationSeconds": 0.13931972789115665
+    },
+    {
+      "pitchMidi": 33,
+      "amplitude": 0.2978959146045869,
+      "startTimeSeconds": 3.484277097505669,
+      "durationSeconds": 0.359909297052154
+    },
+    {
+      "pitchMidi": 49,
+      "amplitude": 0.70211128393809,
+      "startTimeSeconds": 3.4726671201814057,
+      "durationSeconds": 0.10448979591836727
+    },
+    {
+      "pitchMidi": 69,
+      "amplitude": 0.55595130721728,
+      "startTimeSeconds": 3.4262272108843534,
+      "durationSeconds": 0.13931972789115665
+    },
+    {
+      "pitchMidi": 49,
+      "amplitude": 0.716277023156484,
+      "startTimeSeconds": 3.3681773242630384,
+      "durationSeconds": 0.10448979591836727
+    },
+    {
+      "pitchMidi": 45,
+      "amplitude": 0.3611580946228721,
+      "startTimeSeconds": 3.3681773242630384,
+      "durationSeconds": 0.12770975056689338
+    },
+    {
+      "pitchMidi": 48,
+      "amplitude": 0.5028998818662431,
+      "startTimeSeconds": 3.252077551020408,
+      "durationSeconds": 0.10448979591836771
+    },
+    {
+      "pitchMidi": 36,
+      "amplitude": 0.4539840817451477,
+      "startTimeSeconds": 3.252077551020408,
+      "durationSeconds": 0.09287981859410444
+    },
+    {
+      "pitchMidi": 36,
+      "amplitude": 0.6403984477122625,
+      "startTimeSeconds": 3.1127578231292516,
+      "durationSeconds": 0.1393197278911562
+    },
+    {
+      "pitchMidi": 36,
+      "amplitude": 0.7434840090572834,
+      "startTimeSeconds": 2.9269981859410428,
+      "durationSeconds": 0.18575963718820887
+    },
+    {
+      "pitchMidi": 48,
+      "amplitude": 0.43694268115635576,
+      "startTimeSeconds": 2.91538820861678,
+      "durationSeconds": 0.3366893424036279
+    },
+    {
+      "pitchMidi": 92,
+      "amplitude": 0.2806060218385288,
+      "startTimeSeconds": 2.903778231292517,
+      "durationSeconds": 0.16253968253968232
+    },
+    {
+      "pitchMidi": 64,
+      "amplitude": 0.629403419154031,
+      "startTimeSeconds": 2.903778231292517,
+      "durationSeconds": 0.40634920634920624
+    },
+    {
+      "pitchMidi": 67,
+      "amplitude": 0.3534175455570221,
+      "startTimeSeconds": 2.694798639455782,
+      "durationSeconds": 0.1973696145124717
+    },
+    {
+      "pitchMidi": 36,
+      "amplitude": 0.7109655439853668,
+      "startTimeSeconds": 2.694798639455782,
+      "durationSeconds": 0.23219954648526064
+    },
+    {
+      "pitchMidi": 67,
+      "amplitude": 0.27300876677036284,
+      "startTimeSeconds": 2.578698866213152,
+      "durationSeconds": 0.1160997732426301
+    },
+    {
+      "pitchMidi": 36,
+      "amplitude": 0.7700769503911337,
+      "startTimeSeconds": 2.4858190476190476,
+      "durationSeconds": 0.20897959183673454
+    },
+    {
+      "pitchMidi": 64,
+      "amplitude": 0.5663217596105627,
+      "startTimeSeconds": 2.4742090702947843,
+      "durationSeconds": 0.4295691609977328
+    },
+    {
+      "pitchMidi": 48,
+      "amplitude": 0.30423974292352796,
+      "startTimeSeconds": 2.4742090702947843,
+      "durationSeconds": 0.3715192743764173
+    },
+    {
+      "pitchMidi": 36,
+      "amplitude": 0.7627995393492959,
+      "startTimeSeconds": 2.358109297052154,
+      "durationSeconds": 0.12770975056689338
+    },
+    {
+      "pitchMidi": 48,
+      "amplitude": 0.24536740531524023,
+      "startTimeSeconds": 2.2420095238095237,
+      "durationSeconds": 0.13931972789115665
+    },
+    {
+      "pitchMidi": 36,
+      "amplitude": 0.7903944075107574,
+      "startTimeSeconds": 2.2420095238095237,
+      "durationSeconds": 0.11609977324263054
+    },
+    {
+      "pitchMidi": 36,
+      "amplitude": 0.7888069748878479,
+      "startTimeSeconds": 2.1491297052154192,
+      "durationSeconds": 0.09287981859410444
+    },
+    {
+      "pitchMidi": 67,
+      "amplitude": 0.3035295903682709,
+      "startTimeSeconds": 2.091079818594104,
+      "durationSeconds": 0.15092970521541949
+    },
+    {
+      "pitchMidi": 36,
+      "amplitude": 0.6694187432527542,
+      "startTimeSeconds": 2.033029931972789,
+      "durationSeconds": 0.1160997732426301
+    },
+    {
+      "pitchMidi": 64,
+      "amplitude": 0.5345294597821358,
+      "startTimeSeconds": 2.021419954648526,
+      "durationSeconds": 0.45278911564625846
+    },
+    {
+      "pitchMidi": 36,
+      "amplitude": 0.274094609277589,
+      "startTimeSeconds": 1.9620861678004535,
+      "durationSeconds": 0.07094376417233561
+    },
+    {
+      "pitchMidi": 43,
+      "amplitude": 0.48796441692572373,
+      "startTimeSeconds": 1.9272562358276644,
+      "durationSeconds": 0.14060362811791371
+    },
+    {
+      "pitchMidi": 66,
+      "amplitude": 0.5547239849200616,
+      "startTimeSeconds": 1.9156462585034013,
+      "durationSeconds": 0.14060362811791394
+    },
+    {
+      "pitchMidi": 43,
+      "amplitude": 0.6063040718436241,
+      "startTimeSeconds": 1.8343764172335602,
+      "durationSeconds": 0.09287981859410421
+    },
+    {
+      "pitchMidi": 66,
+      "amplitude": 0.6924529075622559,
+      "startTimeSeconds": 1.822766439909297,
+      "durationSeconds": 0.09287981859410421
+    },
+    {
+      "pitchMidi": 47,
+      "amplitude": 0.5704112559556961,
+      "startTimeSeconds": 1.822766439909297,
+      "durationSeconds": 0.22187346938775487
+    },
+    {
+      "pitchMidi": 43,
+      "amplitude": 0.5454701100076947,
+      "startTimeSeconds": 1.7531065759637188,
+      "durationSeconds": 0.08126984126984138
+    },
+    {
+      "pitchMidi": 67,
+      "amplitude": 0.584819532930851,
+      "startTimeSeconds": 1.7298866213151927,
+      "durationSeconds": 0.09287981859410444
+    },
+    {
+      "pitchMidi": 43,
+      "amplitude": 0.6564086133783514,
+      "startTimeSeconds": 1.6253968253968254,
+      "durationSeconds": 0.12770975056689338
+    },
+    {
+      "pitchMidi": 67,
+      "amplitude": 0.694925990971652,
+      "startTimeSeconds": 1.6021768707482993,
+      "durationSeconds": 0.12770975056689338
+    },
+    {
+      "pitchMidi": 47,
+      "amplitude": 0.6182752468369224,
+      "startTimeSeconds": 1.4396371882086167,
+      "durationSeconds": 0.38312925170068035
+    },
+    {
+      "pitchMidi": 43,
+      "amplitude": 0.6355273070789519,
+      "startTimeSeconds": 1.3815873015873017,
+      "durationSeconds": 0.2438095238095237
+    },
+    {
+      "pitchMidi": 38,
+      "amplitude": 0.3254735512392862,
+      "startTimeSeconds": 1.3699773242630386,
+      "durationSeconds": 0.08126984126984116
+    },
+    {
+      "pitchMidi": 69,
+      "amplitude": 0.5740772657669507,
+      "startTimeSeconds": 1.3583673469387756,
+      "durationSeconds": 0.30185941043083897
+    },
+    {
+      "pitchMidi": 67,
+      "amplitude": 0.43771296367049217,
+      "startTimeSeconds": 1.3003174603174603,
+      "durationSeconds": 0.09287981859410421
+    },
+    {
+      "pitchMidi": 43,
+      "amplitude": 0.6645391583442688,
+      "startTimeSeconds": 1.3003174603174603,
+      "durationSeconds": 0.08126984126984138
+    },
+    {
+      "pitchMidi": 47,
+      "amplitude": 0.6982676007530906,
+      "startTimeSeconds": 1.18421768707483,
+      "durationSeconds": 0.25541950113378675
+    },
+    {
+      "pitchMidi": 43,
+      "amplitude": 0.7454534947872162,
+      "startTimeSeconds": 1.18421768707483,
+      "durationSeconds": 0.11609977324263032
+    },
+    {
+      "pitchMidi": 67,
+      "amplitude": 0.6106050660212835,
+      "startTimeSeconds": 1.1609977324263039,
+      "durationSeconds": 0.13931972789115643
+    },
+    {
+      "pitchMidi": 43,
+      "amplitude": 0.7483750490041879,
+      "startTimeSeconds": 1.0332879818594105,
+      "durationSeconds": 0.15092970521541949
+    },
+    {
+      "pitchMidi": 43,
+      "amplitude": 0.7682782486081123,
+      "startTimeSeconds": 0.9404081632653061,
+      "durationSeconds": 0.09287981859410444
+    },
+    {
+      "pitchMidi": 47,
+      "amplitude": 0.7049291729927063,
+      "startTimeSeconds": 0.8707482993197279,
+      "durationSeconds": 0.31346938775510214
+    },
+    {
+      "pitchMidi": 38,
+      "amplitude": 0.4406334839083932,
+      "startTimeSeconds": 0.7778684807256235,
+      "durationSeconds": 0.1277097505668935
+    },
+    {
+      "pitchMidi": 47,
+      "amplitude": 0.7349159580010635,
+      "startTimeSeconds": 0.7198185941043084,
+      "durationSeconds": 0.15092970521541949
+    },
+    {
+      "pitchMidi": 43,
+      "amplitude": 0.7305334147654081,
+      "startTimeSeconds": 0.7198185941043084,
+      "durationSeconds": 0.2205895691609977
+    },
+    {
+      "pitchMidi": 47,
+      "amplitude": 0.28100086748600006,
+      "startTimeSeconds": 0.626938775510204,
+      "durationSeconds": 0.09287981859410432
+    },
+    {
+      "pitchMidi": 50,
+      "amplitude": 0.445185790459315,
+      "startTimeSeconds": 0.5340589569160997,
+      "durationSeconds": 0.1741496598639456
+    },
+    {
+      "pitchMidi": 38,
+      "amplitude": 0.5694908120415427,
+      "startTimeSeconds": 0.5224489795918368,
+      "durationSeconds": 0.25541950113378675
+    },
+    {
+      "pitchMidi": 50,
+      "amplitude": 0.42362679292758304,
+      "startTimeSeconds": 0.3947392290249433,
+      "durationSeconds": 0.13931972789115643
+    },
+    {
+      "pitchMidi": 38,
+      "amplitude": 0.7217341909805933,
+      "startTimeSeconds": 0.3831292517006803,
+      "durationSeconds": 0.1393197278911565
+    },
+    {
+      "pitchMidi": 38,
+      "amplitude": 0.656336350100381,
+      "startTimeSeconds": 0.301859410430839,
+      "durationSeconds": 0.08126984126984127
+    },
+    {
+      "pitchMidi": 62,
+      "amplitude": 0.3207286112010479,
+      "startTimeSeconds": 0.29024943310657597,
+      "durationSeconds": 0.09287981859410432
+    },
+    {
+      "pitchMidi": 50,
+      "amplitude": 0.5018814437919192,
+      "startTimeSeconds": 0.29024943310657597,
+      "durationSeconds": 0.10448979591836732
+    },
+    {
+      "pitchMidi": 69,
+      "amplitude": 0.5502356673989978,
+      "startTimeSeconds": 3.3333473922902495,
+      "durationSeconds": 0.08126984126984116
+    },
+    {
+      "pitchMidi": 31,
+      "amplitude": 0.3522576444289264,
+      "startTimeSeconds": 10.153539682539684,
+      "durationSeconds": 0.19736961451247126
+    },
+    {
+      "pitchMidi": 48,
+      "amplitude": 0.34432220458984375,
+      "startTimeSeconds": 8.863548299319728,
+      "durationSeconds": 0.09287981859410444
+    },
+    {
+      "pitchMidi": 38,
+      "amplitude": 0.3239370808005333,
+      "startTimeSeconds": 5.656626757369614,
+      "durationSeconds": 0.18575963718820887
+    },
+    {
+      "pitchMidi": 68,
+      "amplitude": 0.3233874775469303,
+      "startTimeSeconds": 8.41075918367347,
+      "durationSeconds": 0.09287981859410266
+    }
+  ],
+  "selected": [
+    {
+      "time": 0.279,
+      "pitch": 62,
+      "amplitude": 0.3207286112010479
+    },
+    {
+      "time": 1.161,
+      "pitch": 67,
+      "amplitude": 0.6106050660212835
+    },
+    {
+      "time": 1.382,
+      "pitch": 69,
+      "amplitude": 0.5740772657669507
+    },
+    {
+      "time": 1.602,
+      "pitch": 67,
+      "amplitude": 0.694925990971652
+    },
+    {
+      "time": 1.823,
+      "pitch": 66,
+      "amplitude": 0.6924529075622559
+    },
+    {
+      "time": 2.043,
+      "pitch": 64,
+      "amplitude": 0.5345294597821358
+    },
+    {
+      "time": 2.473,
+      "pitch": 64,
+      "amplitude": 0.5663217596105627
+    },
+    {
+      "time": 2.914,
+      "pitch": 64,
+      "amplitude": 0.629403419154031
+    },
+    {
+      "time": 3.355,
+      "pitch": 69,
+      "amplitude": 0.55595130721728
+    },
+    {
+      "time": 3.796,
+      "pitch": 69,
+      "amplitude": 0.6498384177684784
+    },
+    {
+      "time": 4.005,
+      "pitch": 71,
+      "amplitude": 0.6959288045763969
+    },
+    {
+      "time": 4.226,
+      "pitch": 69,
+      "amplitude": 0.6800462603569031
+    },
+    {
+      "time": 4.447,
+      "pitch": 67,
+      "amplitude": 0.6640182316303254
+    },
+    {
+      "time": 4.667,
+      "pitch": 66,
+      "amplitude": 0.5865090233939034
+    },
+    {
+      "time": 5.108,
+      "pitch": 62,
+      "amplitude": 0.545713946223259
+    },
+    {
+      "time": 5.538,
+      "pitch": 62,
+      "amplitude": 0.609445913978245
+    },
+    {
+      "time": 5.979,
+      "pitch": 71,
+      "amplitude": 0.5068807788193226
+    },
+    {
+      "time": 6.142,
+      "pitch": 71,
+      "amplitude": 0.4154910147190094
+    },
+    {
+      "time": 6.42,
+      "pitch": 71,
+      "amplitude": 0.6678856346342299
+    },
+    {
+      "time": 6.641,
+      "pitch": 72,
+      "amplitude": 0.5603956925241571
+    },
+    {
+      "time": 6.85,
+      "pitch": 71,
+      "amplitude": 0.6785192315777143
+    },
+    {
+      "time": 7.07,
+      "pitch": 69,
+      "amplitude": 0.590328162908554
+    },
+    {
+      "time": 7.291,
+      "pitch": 67,
+      "amplitude": 0.6168580310685294
+    },
+    {
+      "time": 7.732,
+      "pitch": 64,
+      "amplitude": 0.5879553639888764
+    },
+    {
+      "time": 8.173,
+      "pitch": 62,
+      "amplitude": 0.7435826744352069
+    },
+    {
+      "time": 8.382,
+      "pitch": 62,
+      "amplitude": 0.641896516084671
+    },
+    {
+      "time": 9.044,
+      "pitch": 69,
+      "amplitude": 0.6189089549912347
+    },
+    {
+      "time": 9.485,
+      "pitch": 66,
+      "amplitude": 0.5439884918076652
+    },
+    {
+      "time": 9.927,
+      "pitch": 67,
+      "amplitude": 0.49141329526901245
+    },
+    {
+      "time": 10.797,
+      "pitch": 62,
+      "amplitude": 0.32641049325466154
+    },
+    {
+      "time": 11.238,
+      "pitch": 55,
+      "amplitude": 0.2955352483051164
+    },
+    {
+      "time": 11.68,
+      "pitch": 67,
+      "amplitude": 0.5679843851498195
+    },
+    {
+      "time": 11.889,
+      "pitch": 69,
+      "amplitude": 0.3604571421941121
+    }
+  ]
+}

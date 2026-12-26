@@ -1,0 +1,7 @@
+const {test}=require('node:test'),assert=require('node:assert/strict'),{makeRail}=require('./guided-rail'),{checkRail,distanceToKey}=require('./rail-clearance');
+const key=(x,y)=>({surfaceX:x,surfaceY:y,nx:0,ny:1,halfLength:.15});
+test('distance measures the full rectangular key cross section',()=>{const p=key(0,0);assert.equal(distanceToKey(0,.035,p),0);assert.ok(Math.abs(distanceToKey(0,.17,p)-.1)<1e-12);assert.ok(Math.abs(distanceToKey(.25,.035,p)-.1)<1e-12);});
+test('clear guide reports no possible ball or rail contacts',()=>{const rail=makeRail({speed:2,curvature:0,theta:0,friction:1});assert.deepEqual(checkRail(rail,.5,[key(5,5)]).possibleContacts,[]);});
+test('a key intersecting the guided path is reported',()=>{const rail=makeRail({speed:2,curvature:0,theta:0,friction:1});const result=checkRail(rail,.5,[key(.5,0)]);assert.ok(result.possibleContacts.some(x=>x.keyIndex===0&&x.part==='ball'));});
+test('conservative intervals flag a fast crossing between samples',()=>{const rail=makeRail({speed:8,curvature:0,theta:0,radius:.01,friction:1});const result=checkRail(rail,.1,[{...key(.2,0),halfLength:.01}],{step:.05,railRadius:0});assert.ok(result.possibleContacts.some(x=>x.part==='ball'));});
+test('checks a slipping sphere with its kinetic-friction speed bound',()=>{const rail=require('./sliding-rail').makeRail({speed:3,omega:-10,radius:.1,kineticFriction:.3,staticFriction:.5});const result=checkRail(rail,.2,[key(.25,0)]);assert.ok(result.possibleContacts.some(x=>x.part==='ball'));});

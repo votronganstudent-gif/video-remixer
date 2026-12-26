@@ -1,0 +1,13 @@
+﻿  // Solid sphere rolls without slipping on a curved launch rail. The centre
+  // path has curvature k, and t=0 is the instant the sphere leaves the rail.
+  function launchRailState(scene,t){
+    if(scene.mode!=='bouncing'||!Number.isFinite(t)||t>0)throw Error('Thời điểm ray phóng không hợp lệ.');
+    const theta0=Math.atan2(scene.initial.vy,scene.initial.vx),k=-.35/(scene.speed*.6+1),g=scene.gravity;
+    // State consists of centre-path arc length and speed. RK4 preserves the
+    // same rolling energy law as the closed-form straight-rail model.
+    let arc=0,speed=scene.speed,remaining=t;
+    function deriv(s,v){return [v,(5/7)*g*Math.sin(theta0+k*s)];}
+    while(remaining < -1e-12){const h=Math.max(-.004,remaining),a=deriv(arc,speed),b=deriv(arc+h*a[0]/2,speed+h*a[1]/2),c=deriv(arc+h*b[0]/2,speed+h*b[1]/2),d=deriv(arc+h*c[0],speed+h*c[1]);arc+=h*(a[0]+2*b[0]+2*c[0]+d[0])/6;speed+=h*(a[1]+2*b[1]+2*c[1]+d[1])/6;remaining-=h;}
+    const theta=theta0+k*arc,tx=Math.cos(theta),ty=Math.sin(theta),x=(Math.sin(theta)-Math.sin(theta0))/k,y=(Math.cos(theta0)-Math.cos(theta))/k;
+    return {x,y,vx:tx*speed,vy:ty*speed,angularVelocity:speed/scene.radius,distance:arc,tx,ty,curvature:k,normalForcePerMass:g*tx-speed*speed*k};
+  }

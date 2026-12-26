@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><title>LOAD</title><body><script src="../scene-engine.js"></script><script>
+(async()=>{try{
+  const ac=new AudioContext();
+  const source=await ac.decodeAudioData(await (await fetch('file:///D:/AI_Video_Assets/Music/We%20Wish%20You%20A%20Merry%20Christmas.mp3')).arrayBuffer());
+  const result=await ac.decodeAudioData(await (await fetch('../output/music-ball-contact-frames.webm')).arrayBuffer());
+  const firstNote=.279,firstImpact=1.2,audioStart=firstImpact-firstNote;
+  const checks=[0,10,25,45].map(t=>SceneEngine.compareAudio(source.getChannelData(0),source.sampleRate,result.getChannelData(0),result.sampleRate,t,audioStart+t));
+  document.body.textContent=JSON.stringify({audioStart,checks});await ac.close();
+}catch(e){document.body.textContent='ERROR '+e.stack}document.title='DONE';})();</script></body>

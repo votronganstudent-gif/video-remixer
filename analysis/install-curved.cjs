@@ -1,0 +1,1 @@
+﻿const fs=require('fs');const f='scene-engine.js';let s=fs.readFileSync(f,'utf8'),a=s.indexOf('  // Solid sphere rolls without slipping up a straight launch rail.'),b=s.indexOf('  // Exact continuous sweep',a);if(a<0||b<0)throw Error('missing rail markers');s=s.slice(0,a)+fs.readFileSync('analysis/curved-rail.tmp','utf8')+'\n'+s.slice(b);fs.writeFileSync(f,s);

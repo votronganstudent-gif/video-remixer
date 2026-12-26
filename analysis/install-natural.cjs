@@ -1,0 +1,1 @@
+﻿const fs=require('fs');const f='scene-engine.js';let s=fs.readFileSync(f,'utf8'),i=s.indexOf('  // Audit animation frame times');if(i<0)throw Error('marker');s=s.slice(0,i)+fs.readFileSync('analysis/natural-plan.tmp','utf8')+'\n'+s.slice(i);s=s.replace('const api={plan,planBouncing,planBallistic,', 'const api={plan,planBouncing,planNatural,planBallistic,');fs.writeFileSync(f,s);

@@ -1,0 +1,161 @@
+{
+  "warning": "Complex spectral change may reflect overlapping notes, detuning, vibrato or noise; it is not proof of a melody onset.",
+  "rows": [
+    {
+      "index": 26,
+      "time": 8.382,
+      "pitch": 62,
+      "amplitudeRatio": 0.5685078088940367,
+      "phaseEvidence": {
+        "before": 0.13965523798907697,
+        "after": 0.0799636011586412,
+        "complexChange": 0.9346143857648744,
+        "phaseChange": -2.4099015099948176
+      }
+    },
+    {
+      "index": 33,
+      "time": 11.68,
+      "pitch": 67,
+      "amplitudeRatio": 0.8565586027615225,
+      "phaseEvidence": {
+        "before": 0.08460700769716448,
+        "after": 0.0733274188996751,
+        "complexChange": 0.47179349205238735,
+        "phaseChange": -0.9798960790413321
+      }
+    },
+    {
+      "index": 56,
+      "time": 18.901,
+      "pitch": 62,
+      "amplitudeRatio": 0.6009669605063771,
+      "phaseEvidence": {
+        "before": 0.12765602476537835,
+        "after": 0.07731802015408835,
+        "complexChange": 0.9537086644204756,
+        "phaseChange": -2.543562648713683
+      }
+    },
+    {
+      "index": 76,
+      "time": 29.408,
+      "pitch": 62,
+      "amplitudeRatio": 0.5703275690691344,
+      "phaseEvidence": {
+        "before": 0.1495858649466729,
+        "after": 0.08588327029120686,
+        "complexChange": 0.9669294083566217,
+        "phaseChange": -2.6399721519536654
+      }
+    },
+    {
+      "index": 82,
+      "time": 32.264,
+      "pitch": 69,
+      "amplitudeRatio": 0.9868294854825616,
+      "phaseEvidence": {
+        "before": 0.06844297625535305,
+        "after": 0.06852837652841896,
+        "complexChange": 0.06849304415223319,
+        "phaseChange": -0.13809028001831128
+      }
+    },
+    {
+      "index": 83,
+      "time": 32.694,
+      "pitch": 67,
+      "amplitudeRatio": 0.8291423482582821,
+      "phaseEvidence": {
+        "before": 0.08885966658327761,
+        "after": 0.07450645496455707,
+        "complexChange": 0.5253219161281293,
+        "phaseChange": -1.1012201064382896
+      }
+    },
+    {
+      "index": 85,
+      "time": 33.135,
+      "pitch": 67,
+      "amplitudeRatio": 1.1072895373311245,
+      "phaseEvidence": {
+        "before": 0.061491908067753065,
+        "after": 0.06919663597129613,
+        "complexChange": 0.5086854230302539,
+        "phaseChange": -1.070516700126
+      }
+    },
+    {
+      "index": 90,
+      "time": 34.667,
+      "pitch": 64,
+      "amplitudeRatio": 0.7257407321443919,
+      "phaseEvidence": {
+        "before": 0.10215445372300103,
+        "after": 0.07486338876891559,
+        "complexChange": 0.26168596782404013,
+        "phaseChange": 0.43513837613355016
+      }
+    },
+    {
+      "index": 95,
+      "time": 35.979,
+      "pitch": 67,
+      "amplitudeRatio": 0.9748000803111453,
+      "phaseEvidence": {
+        "before": 0.06464309380473597,
+        "after": 0.06398889311273999,
+        "complexChange": 0.5425075109864015,
+        "phaseChange": -1.156856242101497
+      }
+    },
+    {
+      "index": 103,
+      "time": 38.603,
+      "pitch": 69,
+      "amplitudeRatio": 0.7857191784003786,
+      "phaseEvidence": {
+        "before": 0.1169525943694201,
+        "after": 0.09267761553814366,
+        "complexChange": 0.3679421781059338,
+        "phaseChange": -0.7225592495669265
+      }
+    },
+    {
+      "index": 107,
+      "time": 39.915,
+      "pitch": 62,
+      "amplitudeRatio": 0.5538076430314309,
+      "phaseEvidence": {
+        "before": 0.13414950564195707,
+        "after": 0.07484682917644614,
+        "complexChange": 0.9302221033783741,
+        "phaseChange": -2.381966386376193
+      }
+    },
+    {
+      "index": 119,
+      "time": 45.186,
+      "pitch": 64,
+      "amplitudeRatio": 0.5618388535839854,
+      "phaseEvidence": {
+        "before": 0.1169487159828861,
+        "after": 0.06626817136952434,
+        "complexChange": 0.3223526024678483,
+        "phaseChange": 0.3533857379601083
+      }
+    },
+    {
+      "index": 133,
+      "time": 49.122,
+      "pitch": 69,
+      "amplitudeRatio": 0.650505142973514,
+      "phaseEvidence": {
+        "before": 0.11966010895375606,
+        "after": 0.07849002142611831,
+        "complexChange": 0.5564824742474025,
+        "phaseChange": -1.1192075043373202
+      }
+    }
+  ]
+}

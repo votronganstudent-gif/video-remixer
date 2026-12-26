@@ -1,0 +1,11 @@
+﻿  // Audit animation frame times against planned impact times. This measures
+  // canvas draws, not decoded WebM presentation or audio device latency.
+  function frameAudit(events,sceneOffset=0){
+    const rows=events.map(e=>({index:e.index,time:e.time+sceneOffset,frameTime:null,delta:null}));
+    let previous=null,largestGap=0,frames=0;
+    function observe(time){if(!Number.isFinite(time))return;frames++;if(previous!==null&&time>=previous)largestGap=Math.max(largestGap,time-previous);previous=time;
+      for(const row of rows){const d=time-row.time;if(row.delta===null||Math.abs(d)<Math.abs(row.delta)){row.delta=d;row.frameTime=time;}}
+    }
+    function result(from=-Infinity,to=Infinity){const selected=rows.filter(row=>row.time>=from&&row.time<=to);return {rows:selected,frames,largestGap,maxAbsDelta:selected.length?Math.max(...selected.map(row=>row.delta===null?Infinity:Math.abs(row.delta))):0};}
+    return {observe,result};
+  }

@@ -1,0 +1,5 @@
+﻿const {test}=require('node:test'),assert=require('node:assert/strict'),{frameSchedule}=require('./scene-engine');
+test('adds exact impact frames without large gaps or duplicate WebM timestamps',()=>{let events=[.2,.731,1.161,1.382],s=frameSchedule(2,events,60);for(const t of events)assert.ok(s.times.some(x=>Math.abs(x-t)<1e-12));for(let i=1;i<s.times.length;i++){assert.ok(s.times[i]-s.times[i-1]<=1/60+1e-9);assert.ok(Math.round(s.times[i]*1000)>Math.round(s.times[i-1]*1000));}});
+test('anchors intervals at impacts without very short frames',()=>{let s=frameSchedule(1,[.5004,.731],60);for(const t of [.5004,.731]){let i=s.times.indexOf(t);assert.ok(i>=0);assert.ok(s.times[i+1]-t>.014);}});
+test('rejects impossible impact times and colliding timestamps',()=>{assert.throws(()=>frameSchedule(1,[1.1],60));assert.throws(()=>frameSchedule(1,[.5001,.5002],60));});
+test('keeps a frame at zero for an event in the first half millisecond',()=>{let s=frameSchedule(1,[.0004],60);assert.equal(s.times[0],0);assert.equal(s.times.length,60);});

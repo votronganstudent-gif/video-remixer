@@ -1,0 +1,1 @@
+﻿const fs=require('fs'),f='package.json',p=JSON.parse(fs.readFileSync(f,'utf8'));p.scripts.test='node --test audio-compare.test.js frame-audit.test.js collision-sweep.test.js bouncing.test.js launch-rail.test.js scene-engine.test.js melody-select.test.js demo-physics.test.js physics.test.js core.test.js';fs.writeFileSync(f,JSON.stringify(p,null,2)+'\n');

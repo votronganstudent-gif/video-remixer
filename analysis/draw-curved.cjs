@@ -1,0 +1,3 @@
+﻿const fs=require('fs');let f='scene-app.js',s=fs.readFileSync(f,'utf8');const a=s.indexOf('    const begin=SceneEngine.launchRailState(scene,-lead)'),b=s.indexOf('    for(const e of scene.events)',a);if(a<0||b<0)throw Error('rail render marker');const rail=`    ctx.strokeStyle='#aab9cb';ctx.lineWidth=3;ctx.beginPath();
+    for(let i=0;i<=30;i++){const point=SceneEngine.launchRailState(scene,-lead+lead*i/30),normalX=-point.ty,normalY=point.tx,railX=w0+(point.x+normalX*scene.radius-camX)*scale,railY=h0+(point.y+normalY*scene.radius-camY)*scale;if(i===0)ctx.moveTo(railX,railY);else ctx.lineTo(railX,railY);}ctx.stroke();
+`;s=s.slice(0,a)+rail+s.slice(b);fs.writeFileSync(f,s);

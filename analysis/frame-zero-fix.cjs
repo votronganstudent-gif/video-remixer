@@ -1,0 +1,1 @@
+﻿const fs=require('fs'),f='scene-engine.js';let s=fs.readFileSync(f,'utf8');s=s.replace('if(index<frames.length&&Math.round(frames[index]*1000)===Math.round(t*1000))frames[index]=t;else frames.push(t);','if(index<frames.length&&Math.round(frames[index]*1000)===Math.round(t*1000)){if(index!==0)frames[index]=t;}else frames.push(t);');fs.writeFileSync(f,s);

@@ -1,0 +1,1 @@
+﻿const fs=require('fs');const f='scene-engine.js';let s=fs.readFileSync(f,'utf8');let i=s.indexOf('  // Spectral flux:');if(i<0)throw Error('marker');s=s.slice(0,i)+fs.readFileSync('analysis/frame-audit.tmp','utf8')+'\n'+s.slice(i);s=s.replace('detect,sweepSegment,launchRailState}', 'detect,sweepSegment,launchRailState,frameAudit}');fs.writeFileSync(f,s);

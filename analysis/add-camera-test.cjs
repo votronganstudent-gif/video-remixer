@@ -1,0 +1,1 @@
+﻿const fs=require('fs'),f='package.json',p=JSON.parse(fs.readFileSync(f,'utf8'));p.scripts.test=p.scripts.test.replace('natural-plan.test.js','natural-plan.test.js camera-gravity.test.js');fs.writeFileSync(f,JSON.stringify(p,null,2)+'\n');

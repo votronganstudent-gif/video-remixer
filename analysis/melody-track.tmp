@@ -1,0 +1,20 @@
+﻿// Track a single sustained note through the polyphonic transcription. An
+// accompaniment onset is discarded when the selected lead note continues.
+// This remains a heuristic: transcribed notes do not identify instruments.
+function selectMelodyTrack(notes,attacks,options={}){
+  const onsetTolerance=options.onsetTolerance??.10,minDuration=options.minDuration??.09,minAmp=options.minAmplitude??.2;
+  const candidates=notes.map((n,id)=>({...n,id})).filter(n=>Number.isFinite(n.startTimeSeconds)&&Number.isFinite(n.durationSeconds)&&Number.isFinite(n.pitchMidi)&&Number.isFinite(n.amplitude)&&n.startTimeSeconds>=0&&n.durationSeconds>=minDuration&&n.amplitude>=minAmp&&n.pitchMidi>=48&&n.pitchMidi<=95);
+  const steps=[];for(const t of attacks){if(!Number.isFinite(t)||t<0)continue;const active=candidates.filter(n=>n.startTimeSeconds<=t+onsetTolerance&&n.startTimeSeconds+n.durationSeconds>=t-.015);if(active.length)steps.push({time:t,active});}
+  if(!steps.length)return [];
+  const costs=[],backs=[];
+  for(let i=0;i<steps.length;i++){costs[i]=[];backs[i]=[];const group=steps[i].active;for(let j=0;j<group.length;j++){
+    const n=group[j],onset=Math.abs(n.startTimeSeconds-steps[i].time)<=onsetTolerance,emission=2*n.amplitude+.035*(n.pitchMidi-60)+(onset?.08:0);let best=-Infinity,bestIndex=-1;
+    if(i===0){best=0;}else for(let k=0;k<steps[i-1].active.length;k++){const prev=steps[i-1].active[k],same=n.id===prev.id;if(!same&&!onset)continue;let transition=same?.45:-.035*Math.abs(n.pitchMidi-prev.pitchMidi);if(!same&&n.pitchMidi===prev.pitchMidi)transition+=.12;const score=costs[i-1][k]+transition;if(score>best){best=score;bestIndex=k;}}
+    // An otherwise unreachable state starts a new phrase, with a penalty.
+    if(!Number.isFinite(best)){best=i?Math.max(...costs[i-1])-.8:0;if(i)bestIndex=costs[i-1].indexOf(Math.max(...costs[i-1]));}
+    costs[i][j]=best+emission;backs[i][j]=bestIndex;
+  }}
+  let idx=costs.at(-1).indexOf(Math.max(...costs.at(-1))),path=[];for(let i=steps.length-1;i>=0;i--){path.push({time:steps[i].time,note:steps[i].active[idx]});idx=backs[i][idx];}path.reverse();
+  const output=[];let previousId=null;for(const p of path){if(p.note.id!==previousId&&Math.abs(p.note.startTimeSeconds-p.time)<=onsetTolerance){if(!output.length||p.time-output.at(-1).time>=.08)output.push({time:p.time,pitch:p.note.pitchMidi,amplitude:p.note.amplitude});}previousId=p.note.id;}
+  return output;
+}

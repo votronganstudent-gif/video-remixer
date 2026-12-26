@@ -1,0 +1,1 @@
+﻿const fs=require('fs');const f='scene-engine.js';let s=fs.readFileSync(f,'utf8'),a=s.indexOf('  // Experimental monophonic pitch tracking.'),b=s.indexOf('  // Spectral flux:',a);if(a<0||b<0)throw Error('markers');s=s.slice(0,a)+s.slice(b);s=s.replace('frameAudit,compareAudio,detectMelody}', 'frameAudit,compareAudio}');fs.writeFileSync(f,s);

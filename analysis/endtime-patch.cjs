@@ -1,0 +1,1 @@
+﻿const fs=require('fs');const f='scene-app.js';let s=fs.readFileSync(f,'utf8');s=s.replace("SceneEngine.planBouncing(times):SceneEngine.plan(times)","SceneEngine.planBouncing(times,{endTime:.6+audio.duration-startOffset}):SceneEngine.plan(times)");fs.writeFileSync(f,s);

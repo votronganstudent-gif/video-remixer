@@ -1,0 +1,5 @@
+const fs=require('node:fs'),phase=require('../attack-phase'),b=fs.readFileSync('analysis/full-mono-22050.f32'),samples=new Float32Array(b.buffer,b.byteOffset,b.byteLength/4);
+function vector(time,pitches){return pitches.map(p=>phase.compare(samples,22050,time,p)?.after??0);}
+function similarity(a,b){const dot=a.reduce((s,x,i)=>s+x*b[i],0),norm=Math.hypot(...a)*Math.hypot(...b);return norm?dot/norm:null;}
+const cases=[{target:32.264,pitches:[43,55,67,79],references:[.731,11.238,21.745]},{target:31.823,pitches:[38,50,62,74],references:[.279,10.797,21.304]},{target:48.681,pitches:[48,60,72,84],references:[6.641,17.148,38.174]}],rows=cases.map(c=>{const targetVector=vector(c.target,c.pitches);return {...c,targetVector,matches:c.references.map(time=>{const referenceVector=vector(time,c.pitches);return {time,referenceVector,cosine:similarity(targetVector,referenceVector)};})};});
+fs.writeFileSync('analysis/melody-timbre-comparison.json',JSON.stringify({warning:'Harmonic similarity is not source separation: shared bass, chords, overtones and different arrangements can mimic a match.',rows},null,2));console.log(JSON.stringify(rows,null,2));

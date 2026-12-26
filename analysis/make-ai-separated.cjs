@@ -1,0 +1,1 @@
+﻿const fs=require('fs');let s=fs.readFileSync('analysis/ai-song-check.cjs','utf8');s=s.replace('D:\\\\AI_Video_Assets\\\\Music\\\\We Wish You A Merry Christmas.mp3','D:\\\\VideoProjects\\\\video-remixer\\\\analysis\\\\stem-other.wav').replace('analysis/ai-song-output.json','analysis/ai-separated-output.json');fs.writeFileSync('analysis/ai-separated-check.cjs',s);

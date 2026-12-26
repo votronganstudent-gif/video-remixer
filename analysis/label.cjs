@@ -1,0 +1,1 @@
+﻿const fs=require('fs');let f='scene-app.js',s=fs.readFileSync(f,'utf8');s=s.replace(/ctx\.fillText\(`\$\{Math\.max\(0,t\)\.toFixed\(2\)\} s`,20,34\);/,"ctx.fillText('Nhạc: '+Math.max(0,startOffset+t-lead-scene.events[0].time).toFixed(2)+' s',20,34);");fs.writeFileSync(f,s);

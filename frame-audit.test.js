@@ -1,0 +1,2 @@
+﻿const {test}=require('node:test'),assert=require('node:assert/strict'),{frameAudit}=require('./scene-engine');
+test('finds closest actually drawn frame per event',()=>{let a=frameAudit([{index:0,time:1},{index:1,time:2}],.2);for(const t of [1.15,1.19,1.22,2.10,2.21,2.3])a.observe(t);let r=a.result();assert.equal(r.frames,6);assert.ok(Math.abs(r.rows[0].delta+.01)<1e-9);assert.ok(Math.abs(r.rows[1].delta-.01)<1e-9);assert.equal(a.result(2,2.5).rows.length,1);});

@@ -1,0 +1,28 @@
+{
+  "warning": "Heuristic ranking only. A strong attack can be accompaniment or a harmonic; no timestamps or pitches are changed.",
+  "suggestions": [
+    {
+      "index": 82,
+      "time": 32.264,
+      "selectedPitch": 69,
+      "selectedComplexChange": 0.06849304415223319,
+      "nextPitch": 67,
+      "alternatives": [
+        {
+          "pitch": 67,
+          "after": 0.042455158980497044,
+          "ratio": 13.972898210761299,
+          "change": 0.9524010265722287,
+          "rank": 2.270960832253623
+        },
+        {
+          "pitch": 71,
+          "after": 0.046723137799478454,
+          "ratio": 13.499986429390212,
+          "change": 0.9301826277354085,
+          "rank": 1.4315269678421705
+        }
+      ]
+    }
+  ]
+}

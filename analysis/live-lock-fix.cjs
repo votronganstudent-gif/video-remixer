@@ -1,0 +1,1 @@
+﻿const fs=require('fs'),f='scene-app.js';let s=fs.readFileSync(f,'utf8');s=s.replace("busy=true;$('play').disabled=true;$('export').disabled=true;$('download').replaceChildren();", "busy=true;$('play').disabled=true;$('export').disabled=true;$('export-live').disabled=true;$('download').replaceChildren();");fs.writeFileSync(f,s);

@@ -1,0 +1,362 @@
+[
+  {
+    "delay": 0.34,
+    "curvature": 0.1,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 0,
+    "maxSpeed": 7.749187784141427
+  },
+  {
+    "delay": 0.34,
+    "curvature": 0,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 0,
+    "maxSpeed": 7.7608687000959256
+  },
+  {
+    "delay": 0.3,
+    "curvature": 0,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 0,
+    "maxSpeed": 7.794413093103719
+  },
+  {
+    "delay": 0.34,
+    "curvature": 0.2,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 0,
+    "maxSpeed": 7.829315627397798
+  },
+  {
+    "delay": 0.3,
+    "curvature": 0.1,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 0,
+    "maxSpeed": 7.832145759923817
+  },
+  {
+    "delay": 0.34,
+    "curvature": -0.1,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 0,
+    "maxSpeed": 7.844951780860283
+  },
+  {
+    "delay": 0.3,
+    "curvature": -0.1,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 0,
+    "maxSpeed": 7.867484922096488
+  },
+  {
+    "delay": 0.3,
+    "curvature": 0.2,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 0,
+    "maxSpeed": 7.879620701426336
+  },
+  {
+    "delay": 0.34,
+    "curvature": -0.2,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 0,
+    "maxSpeed": 7.925739209294298
+  },
+  {
+    "delay": 0.3,
+    "curvature": -0.2,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 0,
+    "maxSpeed": 7.945127657108564
+  },
+  {
+    "delay": 0.26,
+    "curvature": 0,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 0,
+    "maxSpeed": 7.982554083791274
+  },
+  {
+    "delay": 0.26,
+    "curvature": 0.1,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 0,
+    "maxSpeed": 7.99856136945573
+  },
+  {
+    "delay": 0.26,
+    "curvature": 0.2,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 0,
+    "maxSpeed": 8.022117915440129
+  },
+  {
+    "delay": 0.22,
+    "curvature": 0.2,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 0,
+    "maxSpeed": 8.214744606702578
+  },
+  {
+    "delay": 0.22,
+    "curvature": 0.1,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 1,
+    "maxSpeed": 8.207016715426535
+  },
+  {
+    "delay": 0.26,
+    "curvature": -0.1,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 2,
+    "maxSpeed": 7.973171432101693
+  },
+  {
+    "delay": 0.26,
+    "curvature": -0.2,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 12,
+    "maxSpeed": 8.013115502295385
+  },
+  {
+    "delay": 0.22,
+    "curvature": 0,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 12,
+    "maxSpeed": 8.205652586439784
+  },
+  {
+    "delay": 0.22,
+    "curvature": -0.1,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 15,
+    "maxSpeed": 8.20969726538491
+  },
+  {
+    "delay": 0.22,
+    "curvature": -0.2,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 17,
+    "maxSpeed": 8.218291026254276
+  },
+  {
+    "delay": 0.18,
+    "curvature": 0.1,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 27,
+    "maxSpeed": 8.418285007321355
+  },
+  {
+    "delay": 0.18,
+    "curvature": 0.2,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 29,
+    "maxSpeed": 8.41638939667572
+  },
+  {
+    "delay": 0.18,
+    "curvature": 0,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 30,
+    "maxSpeed": 8.425932947030553
+  },
+  {
+    "delay": 0.18,
+    "curvature": -0.2,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 30,
+    "maxSpeed": 8.454462418215845
+  },
+  {
+    "delay": 0.18,
+    "curvature": -0.1,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 31,
+    "maxSpeed": 8.43829633277016
+  },
+  {
+    "delay": 0.14,
+    "curvature": 0,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 36,
+    "maxSpeed": 8.621249431526822
+  },
+  {
+    "delay": 0.14,
+    "curvature": -0.1,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 37,
+    "maxSpeed": 8.638655300195433
+  },
+  {
+    "delay": 0.14,
+    "curvature": -0.2,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 37,
+    "maxSpeed": 8.659530749778737
+  },
+  {
+    "delay": 0.1,
+    "curvature": 0,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 38,
+    "maxSpeed": 8.783777023632142
+  },
+  {
+    "delay": 0.1,
+    "curvature": -0.1,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 42,
+    "maxSpeed": 8.804320527052605
+  },
+  {
+    "delay": 0.1,
+    "curvature": -0.2,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 45,
+    "maxSpeed": 8.828391074486792
+  },
+  {
+    "delay": 0.14,
+    "curvature": 0.1,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 46,
+    "maxSpeed": 8.60835128152268
+  },
+  {
+    "delay": 0.14,
+    "curvature": 0.2,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 50,
+    "maxSpeed": 8.601163378977647
+  },
+  {
+    "delay": 0.1,
+    "curvature": 0.1,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 57,
+    "maxSpeed": 8.768018228067035
+  },
+  {
+    "delay": 0.06,
+    "curvature": -0.2,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 74,
+    "maxSpeed": 8.963819881965975
+  },
+  {
+    "delay": 0.06,
+    "curvature": 0,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 81,
+    "maxSpeed": 8.914298988176292
+  },
+  {
+    "delay": 0.1,
+    "curvature": 0.2,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 90,
+    "maxSpeed": 8.758526289564495
+  },
+  {
+    "delay": 0.06,
+    "curvature": -0.1,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 92,
+    "maxSpeed": 8.937053185251184
+  },
+  {
+    "delay": 0.06,
+    "curvature": 0.1,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 103,
+    "maxSpeed": 8.897155348356282
+  },
+  {
+    "delay": 0.06,
+    "curvature": 0.2,
+    "rails": 7,
+    "failures": 0,
+    "conflicts": 0,
+    "penetrations": 120,
+    "maxSpeed": 8.887534720925032
+  }
+]

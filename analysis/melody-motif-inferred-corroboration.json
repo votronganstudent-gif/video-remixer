@@ -1,0 +1,237 @@
+{
+  "warning": "Matched pitch context, timing and four spectral components are corroborating evidence only; accompaniment, harmonics and arrangement variation prevent voice identity from being proven.",
+  "rows": [
+    {
+      "index": 26,
+      "time": 8.382,
+      "pitch": 62,
+      "matches": [
+        {
+          "referenceIndex": 56,
+          "referenceTime": 18.901,
+          "intervalError": 0.012000000000000455,
+          "harmonicCosine": 0.862953752188227
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "time": 11.68,
+      "pitch": 67,
+      "matches": [
+        {
+          "referenceIndex": 3,
+          "referenceTime": 1.161,
+          "intervalError": 0.012000000000000233,
+          "harmonicCosine": 0.9616551792536737
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "time": 18.901,
+      "pitch": 62,
+      "matches": [
+        {
+          "referenceIndex": 26,
+          "referenceTime": 8.382,
+          "intervalError": 0.012000000000000455,
+          "harmonicCosine": 0.862953752188227
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "time": 29.408,
+      "pitch": 62,
+      "matches": [
+        {
+          "referenceIndex": 56,
+          "referenceTime": 18.901,
+          "intervalError": 0,
+          "harmonicCosine": 0.7535537757264662
+        },
+        {
+          "referenceIndex": 26,
+          "referenceTime": 8.382,
+          "intervalError": 0.012000000000000455,
+          "harmonicCosine": 0.9028354697637978
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "time": 32.694,
+      "pitch": 67,
+      "matches": [
+        {
+          "referenceIndex": 3,
+          "referenceTime": 1.161,
+          "intervalError": 0.001000000000001,
+          "harmonicCosine": 0.9918494485379913
+        },
+        {
+          "referenceIndex": 33,
+          "referenceTime": 11.68,
+          "intervalError": 0.012000000000000455,
+          "harmonicCosine": 0.9615357442141569
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "time": 33.135,
+      "pitch": 67,
+      "matches": [
+        {
+          "referenceIndex": 14,
+          "referenceTime": 4.447,
+          "intervalError": 3.552713678800501e-15,
+          "harmonicCosine": 0.8550139430618083
+        },
+        {
+          "referenceIndex": 5,
+          "referenceTime": 1.602,
+          "intervalError": 0.001000000000001,
+          "harmonicCosine": 0.9265189822223825
+        },
+        {
+          "referenceIndex": 35,
+          "referenceTime": 12.109,
+          "intervalError": 0.0010000000000012221,
+          "harmonicCosine": 0.8898561076408316
+        },
+        {
+          "referenceIndex": 44,
+          "referenceTime": 14.954,
+          "intervalError": 0.011999999999995126,
+          "harmonicCosine": 0.809773005877539
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "time": 34.667,
+      "pitch": 64,
+      "matches": []
+    },
+    {
+      "index": 95,
+      "time": 35.979,
+      "pitch": 67,
+      "matches": [
+        {
+          "referenceIndex": 35,
+          "referenceTime": 12.109,
+          "intervalError": 3.552713678800501e-15,
+          "harmonicCosine": 0.8335079805492563
+        },
+        {
+          "referenceIndex": 5,
+          "referenceTime": 1.602,
+          "intervalError": 3.774758283725532e-15,
+          "harmonicCosine": 0.8188097937778663
+        },
+        {
+          "referenceIndex": 14,
+          "referenceTime": 4.447,
+          "intervalError": 0.0010000000000038867,
+          "harmonicCosine": 0.8466932707448523
+        },
+        {
+          "referenceIndex": 44,
+          "referenceTime": 14.954,
+          "intervalError": 0.010999999999997456,
+          "harmonicCosine": 0.8157527210882182
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "time": 38.603,
+      "pitch": 69,
+      "matches": [
+        {
+          "referenceIndex": 22,
+          "referenceTime": 7.07,
+          "intervalError": 3.552713678800501e-15,
+          "harmonicCosine": 0.953200686074069
+        },
+        {
+          "referenceIndex": 52,
+          "referenceTime": 17.589,
+          "intervalError": 0.01099999999999568,
+          "harmonicCosine": 0.954920541277243
+        },
+        {
+          "referenceIndex": 13,
+          "referenceTime": 4.226,
+          "intervalError": 0.011999999999996902,
+          "harmonicCosine": 0.98367459651096
+        },
+        {
+          "referenceIndex": 43,
+          "referenceTime": 14.745,
+          "intervalError": 0.011999999999996902,
+          "harmonicCosine": 0.9678996971939345
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "time": 39.915,
+      "pitch": 62,
+      "matches": [
+        {
+          "referenceIndex": 26,
+          "referenceTime": 8.382,
+          "intervalError": 3.552713678800501e-15,
+          "harmonicCosine": 0.997092149251585
+        },
+        {
+          "referenceIndex": 56,
+          "referenceTime": 18.901,
+          "intervalError": 0.012000000000004007,
+          "harmonicCosine": 0.8837011525194811
+        }
+      ]
+    },
+    {
+      "index": 119,
+      "time": 45.186,
+      "pitch": 64,
+      "matches": []
+    },
+    {
+      "index": 133,
+      "time": 49.122,
+      "pitch": 69,
+      "matches": [
+        {
+          "referenceIndex": 13,
+          "referenceTime": 4.226,
+          "intervalError": 0.0010000000000012221,
+          "harmonicCosine": 0.9913521330166238
+        },
+        {
+          "referenceIndex": 52,
+          "referenceTime": 17.589,
+          "intervalError": 0.0010000000000012221,
+          "harmonicCosine": 0.9701408852996272
+        },
+        {
+          "referenceIndex": 43,
+          "referenceTime": 14.745,
+          "intervalError": 0.010999999999997456,
+          "harmonicCosine": 0.9884675073014646
+        },
+        {
+          "referenceIndex": 22,
+          "referenceTime": 7.07,
+          "intervalError": 0.011999999999996014,
+          "harmonicCosine": 0.9682229035195195
+        }
+      ]
+    }
+  ]
+}

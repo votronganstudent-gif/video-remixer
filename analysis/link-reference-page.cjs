@@ -1,0 +1,1 @@
+const fs=require('node:fs');const path='scene.html';let html=fs.readFileSync(path,'utf8');const target='<a href="/demo.html">';if(!html.includes(target))throw Error('Không tìm thấy liên kết cảnh thử.');html=html.replace(target,'<a href="/reference.html">Kiểm tra video mẫu</a> · '+target);fs.writeFileSync(path,html);

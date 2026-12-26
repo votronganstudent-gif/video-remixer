@@ -1,0 +1,1 @@
+require('esbuild').buildSync({entryPoints:['scripts/concert-view.js'],outfile:'concert-view.bundle.js',bundle:true,minify:true,loader:{'.png':'dataurl'},platform:'browser',format:'iife',target:['chrome110','edge110']});

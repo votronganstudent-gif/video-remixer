@@ -1,0 +1,74 @@
+{
+  "warning": "Heuristic alternatives; a repeated pattern or harmonic is not proof of lead-voice identity.",
+  "suggestions": [
+    {
+      "index": 80,
+      "time": 31.823,
+      "selectedPitch": 60,
+      "candidatePitch": 62,
+      "references": [
+        {
+          "index": 30,
+          "time": 10.797
+        },
+        {
+          "index": 60,
+          "time": 21.304
+        },
+        {
+          "index": 0,
+          "time": 0.279
+        }
+      ],
+      "frequencyRatio": 3.4631056397295263,
+      "complexChange": 0.8183923745085525,
+      "harmonicAmbiguity": false
+    },
+    {
+      "index": 81,
+      "time": 32.264,
+      "selectedPitch": 69,
+      "candidatePitch": 67,
+      "references": [
+        {
+          "index": 31,
+          "time": 11.238
+        },
+        {
+          "index": 61,
+          "time": 21.745
+        },
+        {
+          "index": 1,
+          "time": 0.731
+        }
+      ],
+      "frequencyRatio": 13.972898210761299,
+      "complexChange": 0.9524010265722287,
+      "harmonicAmbiguity": false
+    },
+    {
+      "index": 130,
+      "time": 48.681,
+      "selectedPitch": 60,
+      "candidatePitch": 72,
+      "references": [
+        {
+          "index": 19,
+          "time": 6.641
+        },
+        {
+          "index": 49,
+          "time": 17.148
+        },
+        {
+          "index": 100,
+          "time": 38.174
+        }
+      ],
+      "frequencyRatio": 21.35272423075893,
+      "complexChange": 0.9445440397785865,
+      "harmonicAmbiguity": true
+    }
+  ]
+}

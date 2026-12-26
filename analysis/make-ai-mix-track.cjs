@@ -1,0 +1,1 @@
+﻿const fs=require('fs');let s=fs.readFileSync('analysis/ai-separated-check.cjs','utf8');s=s.replace('stem-other.wav','mix.wav').replace('ai-separated-output.json','ai-mix-track-output.json');fs.writeFileSync('analysis/ai-mix-track-check.cjs',s);

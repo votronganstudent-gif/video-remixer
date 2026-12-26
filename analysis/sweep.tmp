@@ -1,0 +1,24 @@
+﻿  // Exact continuous sweep against both sides of a finite segment and its circular end caps.
+  // Cubic derivative roots split each corner's quartic distance into monotone intervals.
+  function sweepSegment(scene,a,duration,p){
+    const g=scene.gravity,r=scene.radius,eps=1e-7,results=[];
+    const rootsQuadratic=(A,B,C)=>{if(Math.abs(A)<1e-12)return Math.abs(B)<1e-12?[]:[-C/B];let d=B*B-4*A*C;if(d<0)return [];let q=Math.sqrt(Math.max(0,d));return [(-B-q)/(2*A),(-B+q)/(2*A)];};
+    const x=t=>a.x+a.postVx*t,y=t=>a.y+a.vy*t+.5*g*t*t;
+    const projection0=(a.x-p.surfaceX)*p.nx+(a.y-p.surfaceY)*p.ny;
+    for(const side of [-1,1])for(const t of rootsQuadratic(.5*g*p.ny,a.postVx*p.nx+a.vy*p.ny,projection0-side*r)){
+      if(t<=eps||t>=duration-eps)continue;let normalVelocity=a.postVx*p.nx+(a.vy+g*t)*p.ny;if(side*normalVelocity>=0)continue;
+      let along=-(x(t)-p.surfaceX)*p.ny+(y(t)-p.surfaceY)*p.nx;if(Math.abs(along)<=p.halfLength)results.push(t);
+    }
+    for(const sign of [-1,1]){
+      const ex=p.surfaceX-sign*p.ny*p.halfLength,ey=p.surfaceY+sign*p.nx*p.halfLength,dx=a.x-ex,dy=a.y-ey,vx=a.postVx,vy=a.vy;
+      const c=[dx*dx+dy*dy-r*r,2*(dx*vx+dy*vy),vx*vx+vy*vy+g*dy,g*vy,.25*g*g];
+      const f=t=>((((c[4]*t+c[3])*t+c[2])*t+c[1])*t+c[0]);
+      const derivative=t=>((4*c[4]*t+3*c[3])*t+2*c[2])*t+c[1];
+      // Zeros of the second derivative partition the cubic derivative into monotone pieces.
+      const partitions=[0,...rootsQuadratic(12*c[4],6*c[3],2*c[2]).filter(t=>t>0&&t<duration).sort((a,b)=>a-b),duration],stationary=[];
+      for(let i=1;i<partitions.length;i++){let l=partitions[i-1],h=partitions[i],fl=derivative(l),fh=derivative(h);if(Math.abs(fl)<1e-10)stationary.push(l);if(fl*fh<0){for(let k=0;k<55;k++){let m=(l+h)/2,fm=derivative(m);if(fl*fm<=0){h=m;fh=fm;}else{l=m;fl=fm;}}stationary.push((l+h)/2);}}
+      const candidates=[eps,...stationary.filter(t=>t>eps&&t<duration-eps),duration-eps];
+      for(let i=0;i<candidates.length;i++){let t=candidates[i];if(f(t)<-1e-9){results.push(t);break;}if(i&&Math.abs(f(t))<1e-9){results.push(t);break;}}
+    }
+    return results.length?Math.min(...results):null;
+  }

@@ -1,0 +1,12 @@
+﻿node_modules/
+output/
+public/
+analysis/*/chrome-profile/
+analysis/*-profile/
+analysis/*-validation/
+analysis/benchmark/
+analysis/christmas/
+analysis/lead-review/
+analysis/npm-cache/
+analysis/uv-cache/
+*.cmd

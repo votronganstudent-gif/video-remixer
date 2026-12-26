@@ -1,0 +1,18 @@
+{
+  "name": "video-remixer",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test creative/director.test.mjs concert.test.js free3d-scene.test.js reference-profile.test.js audio-compare.test.js attack-phase.test.js melody-evidence.test.js motif-evidence.test.js frame-audit.test.js frame-schedule.test.js collision-sweep.test.js prism-collision-3d.test.js rigid-sphere-3d.test.js obb-sweep-3d.test.js scene-audit-3d.test.js bouncing.test.js natural-plan.test.js camera-gravity.test.js launch-rail.test.js guided-rail.test.js sliding-rail.test.js rail-clearance.test.js hybrid-motion.test.js hybrid-planner.test.js scene-engine.test.js melody-select.test.js melody-track.test.js melody-recovery.test.js demo-physics.test.js physics.test.js core.test.js",
+    "build": "node scripts/build-audio.cjs",
+    "build:public": "node scripts/build-public.cjs"
+  },
+  "dependencies": {
+    "@spotify/basic-pitch": "^1.0.1",
+    "@tensorflow/tfjs": "^3.21.0",
+    "esbuild": "^0.28.2",
+    "mediabunny": "^1.66.7",
+    "three": "^0.180.0"
+  }
+}

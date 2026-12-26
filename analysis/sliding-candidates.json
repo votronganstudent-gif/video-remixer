@@ -1,0 +1,313 @@
+{
+  "warning": "Exploratory only: existing later keys are not replanned; results use conservative 2D bounds.",
+  "rows": [
+    {
+      "note": 30,
+      "sourceTime": 9.927,
+      "curvature": -0.1,
+      "duration": 0.25,
+      "speedAtEntry": 4.101803752574158,
+      "spinAtEntry": 22.760833806246108,
+      "speedAtExit": 1.8066941607624556,
+      "spinAtExit": 14.497066743101604,
+      "slipAtExit": 3.546342169934648,
+      "rollingAtExit": false,
+      "transitionTime": null,
+      "possibleContacts": [
+        {
+          "keyIndex": 29,
+          "part": "ball",
+          "startSeconds": 0,
+          "endSeconds": 0.01
+        }
+      ],
+      "otherPossibleContacts": 0
+    },
+    {
+      "note": 30,
+      "sourceTime": 9.927,
+      "curvature": 0.1,
+      "duration": 0.25,
+      "speedAtEntry": 4.101803752574158,
+      "spinAtEntry": 22.760833806246108,
+      "speedAtExit": 1.6001757722727175,
+      "spinAtExit": 12.725874285922934,
+      "slipAtExit": 3.1272806865834695,
+      "rollingAtExit": false,
+      "transitionTime": null,
+      "possibleContacts": [
+        {
+          "keyIndex": 29,
+          "part": "ball",
+          "startSeconds": 0,
+          "endSeconds": 0.01
+        }
+      ],
+      "otherPossibleContacts": 0
+    },
+    {
+      "note": 60,
+      "sourceTime": 20.434,
+      "curvature": -0.1,
+      "duration": 0.25,
+      "speedAtEntry": 4.0673479761164995,
+      "spinAtEntry": 22.760833806246108,
+      "speedAtExit": 1.770236287810864,
+      "spinAtExit": 14.46976740473698,
+      "slipAtExit": 3.506608376379302,
+      "rollingAtExit": false,
+      "transitionTime": null,
+      "possibleContacts": [
+        {
+          "keyIndex": 59,
+          "part": "ball",
+          "startSeconds": 0,
+          "endSeconds": 0.01
+        }
+      ],
+      "otherPossibleContacts": 0
+    },
+    {
+      "note": 60,
+      "sourceTime": 20.434,
+      "curvature": 0.1,
+      "duration": 0.25,
+      "speedAtEntry": 4.0673479761164995,
+      "spinAtEntry": 22.760833806246108,
+      "speedAtExit": 1.5674679087566374,
+      "spinAtExit": 12.750254304718478,
+      "slipAtExit": 3.097498425322855,
+      "rollingAtExit": false,
+      "transitionTime": null,
+      "possibleContacts": [
+        {
+          "keyIndex": 59,
+          "part": "ball",
+          "startSeconds": 0,
+          "endSeconds": 0.01
+        }
+      ],
+      "otherPossibleContacts": 0
+    },
+    {
+      "note": 62,
+      "sourceTime": 21.745,
+      "curvature": -0.1,
+      "duration": 0.25,
+      "speedAtEntry": 3.985187398138379,
+      "spinAtEntry": 22.760833806246108,
+      "speedAtExit": 1.683382031025961,
+      "spinAtExit": 14.406294724715817,
+      "slipAtExit": 3.412137397991859,
+      "rollingAtExit": false,
+      "transitionTime": null,
+      "possibleContacts": [
+        {
+          "keyIndex": 61,
+          "part": "ball",
+          "startSeconds": 0,
+          "endSeconds": 0.01
+        }
+      ],
+      "otherPossibleContacts": 0
+    },
+    {
+      "note": 62,
+      "sourceTime": 21.745,
+      "curvature": 0.1,
+      "duration": 0.25,
+      "speedAtEntry": 3.985187398138379,
+      "spinAtEntry": 22.760833806246108,
+      "speedAtExit": 1.4894109732549845,
+      "spinAtExit": 12.807000749701633,
+      "slipAtExit": 3.0262510632191804,
+      "rollingAtExit": false,
+      "transitionTime": null,
+      "possibleContacts": [
+        {
+          "keyIndex": 61,
+          "part": "ball",
+          "startSeconds": 0,
+          "endSeconds": 0.01
+        }
+      ],
+      "otherPossibleContacts": 0
+    },
+    {
+      "note": 64,
+      "sourceTime": 23.057,
+      "curvature": -0.1,
+      "duration": 0.25,
+      "speedAtEntry": 4.00820984529121,
+      "spinAtEntry": 22.760833806246108,
+      "speedAtExit": 1.7077082953550704,
+      "spinAtExit": 14.423850094356506,
+      "slipAtExit": 3.438570306677851,
+      "rollingAtExit": false,
+      "transitionTime": null,
+      "possibleContacts": [
+        {
+          "keyIndex": 63,
+          "part": "ball",
+          "startSeconds": 0,
+          "endSeconds": 0.01
+        }
+      ],
+      "otherPossibleContacts": 0
+    },
+    {
+      "note": 64,
+      "sourceTime": 23.057,
+      "curvature": 0.1,
+      "duration": 0.25,
+      "speedAtEntry": 4.00820984529121,
+      "spinAtEntry": 22.760833806246108,
+      "speedAtExit": 1.5112926698648528,
+      "spinAtExit": 12.791297072705673,
+      "slipAtExit": 3.0462483185895337,
+      "rollingAtExit": false,
+      "transitionTime": null,
+      "possibleContacts": [
+        {
+          "keyIndex": 63,
+          "part": "ball",
+          "startSeconds": 0,
+          "endSeconds": 0.01
+        }
+      ],
+      "otherPossibleContacts": 0
+    },
+    {
+      "note": 68,
+      "sourceTime": 25.252,
+      "curvature": -0.1,
+      "duration": 0.25,
+      "speedAtEntry": 4.205654707894814,
+      "spinAtEntry": 22.760833806246108,
+      "speedAtExit": 1.9167001875459273,
+      "spinAtExit": 14.581785526702047,
+      "slipAtExit": 3.666514450750173,
+      "rollingAtExit": false,
+      "transitionTime": null,
+      "possibleContacts": [
+        {
+          "keyIndex": 67,
+          "part": "ball",
+          "startSeconds": 0,
+          "endSeconds": 0.01
+        }
+      ],
+      "otherPossibleContacts": 0
+    },
+    {
+      "note": 68,
+      "sourceTime": 25.252,
+      "curvature": 0.1,
+      "duration": 0.25,
+      "speedAtEntry": 4.205654707894814,
+      "spinAtEntry": 22.760833806246108,
+      "speedAtExit": 1.698662224691126,
+      "spinAtExit": 12.650314147644204,
+      "slipAtExit": 3.2166999224084307,
+      "rollingAtExit": false,
+      "transitionTime": null,
+      "possibleContacts": [
+        {
+          "keyIndex": 67,
+          "part": "ball",
+          "startSeconds": 0,
+          "endSeconds": 0.01
+        }
+      ],
+      "otherPossibleContacts": 0
+    },
+    {
+      "note": 80,
+      "sourceTime": 30.941,
+      "curvature": -0.1,
+      "duration": 0.25,
+      "speedAtEntry": 4.058451962945066,
+      "spinAtEntry": 22.760833806246108,
+      "speedAtExit": 1.7608265971713304,
+      "spinAtExit": 14.462784460602677,
+      "slipAtExit": 3.4963607324436516,
+      "rollingAtExit": false,
+      "transitionTime": null,
+      "possibleContacts": [
+        {
+          "keyIndex": 79,
+          "part": "ball",
+          "startSeconds": 0,
+          "endSeconds": 0.01
+        }
+      ],
+      "otherPossibleContacts": 0
+    },
+    {
+      "note": 80,
+      "sourceTime": 30.941,
+      "curvature": 0.1,
+      "duration": 0.25,
+      "speedAtEntry": 4.058451962945066,
+      "spinAtEntry": 22.760833806246108,
+      "speedAtExit": 1.559020596363326,
+      "spinAtExit": 12.756493044092172,
+      "slipAtExit": 3.089799761654387,
+      "rollingAtExit": false,
+      "transitionTime": null,
+      "possibleContacts": [
+        {
+          "keyIndex": 79,
+          "part": "ball",
+          "startSeconds": 0,
+          "endSeconds": 0.01
+        }
+      ],
+      "otherPossibleContacts": 0
+    },
+    {
+      "note": 111,
+      "sourceTime": 41.459,
+      "curvature": -0.1,
+      "duration": 0.25,
+      "speedAtEntry": 4.09734879239763,
+      "spinAtEntry": 22.760833806246108,
+      "speedAtExit": 2.2631538338616104,
+      "spinAtExit": 18.859615282180087,
+      "slipAtExit": 0,
+      "rollingAtExit": true,
+      "transitionTime": 0.08875268307692029,
+      "possibleContacts": [
+        {
+          "keyIndex": 110,
+          "part": "ball",
+          "startSeconds": 0,
+          "endSeconds": 0.01
+        }
+      ],
+      "otherPossibleContacts": 0
+    },
+    {
+      "note": 111,
+      "sourceTime": 41.459,
+      "curvature": 0.1,
+      "duration": 0.25,
+      "speedAtEntry": 4.09734879239763,
+      "spinAtEntry": 22.760833806246108,
+      "speedAtExit": 2.3517878858985393,
+      "spinAtExit": 19.598232382487815,
+      "slipAtExit": 1.3322676295501878e-15,
+      "rollingAtExit": true,
+      "transitionTime": 0.10757569297999733,
+      "possibleContacts": [
+        {
+          "keyIndex": 110,
+          "part": "ball",
+          "startSeconds": 0,
+          "endSeconds": 0.01
+        }
+      ],
+      "otherPossibleContacts": 0
+    }
+  ]
+}

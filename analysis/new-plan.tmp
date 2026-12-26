@@ -1,0 +1,39 @@
+﻿  const defaults={gravity:9.81,speed:2.5,radius:.12,maxFallSpeed:3.5};
+  function plan(times,opts={}){
+    const {gravity,speed,radius,maxFallSpeed}={...defaults,...opts};
+    if(![gravity,speed,radius,maxFallSpeed].every(Number.isFinite)||gravity<=0||speed<=0||radius<=0||maxFallSpeed<=0)throw Error('Thông số vật lý không hợp lệ.');
+    if(!Array.isArray(times)||!times.length||times.some((t,i)=>!Number.isFinite(t)||t<=0||(i>0&&t-times[i-1]<.08)))throw Error('Mốc va chạm phải tăng dần và cách nhau ít nhất 0,08 giây.');
+    let x=0,y=0,vy=0,vx=speed,previous=0;const events=[];
+    for(let i=0;i<times.length;i++){
+      const time=times[i],dt=time-previous;x+=vx*dt;y+=vy*dt+gravity*dt*dt/2;vy+=gravity*dt;
+      // Only a real horizontal collision can reverse downward velocity.
+      const kind=vy>=maxFallSpeed?'horizontal':'vertical',preVx=vx,preVy=vy;
+      if(kind==='horizontal')vy=-vy;else vx=-vx;
+      events.push({index:i,time,x,y,preVx,preVy,postVx:vx,vy,kind,surfaceX:kind==='vertical'?x+Math.sign(preVx)*radius:null,surfaceY:kind==='horizontal'?y+radius:null});
+      previous=time;
+    }
+    const conflicts=[],halfLength=.20;
+    for(let i=0;i<events.length;i++){
+      const a=i?events[i-1]:{time:0,x:0,y:0,vy:0,postVx:speed},b=events[i],duration=b.time-a.time;
+      for(const p of events){if(p.index===i)continue;
+        if(p.kind==='vertical'){
+          const dt=(p.surfaceX-Math.sign(a.postVx)*radius-a.x)/a.postVx;
+          if(dt<=1e-6||dt>=duration-1e-6)continue;
+          const yy=a.y+a.vy*dt+.5*gravity*dt*dt;
+          if(Math.abs(yy-p.y)<halfLength+radius)conflicts.push({segment:i,obstacle:p.index,time:a.time+dt});
+        } else {
+          // Top face of a horizontal platform, approached while falling.
+          const disc=a.vy*a.vy-2*gravity*(a.y-(p.surfaceY-radius));
+          if(disc<0)continue;const dt=(-a.vy+Math.sqrt(disc))/gravity;
+          if(dt<=1e-6||dt>=duration-1e-6)continue;
+          const xx=a.x+a.postVx*dt;
+          if(Math.abs(xx-p.x)<halfLength+radius)conflicts.push({segment:i,obstacle:p.index,time:a.time+dt});
+        }
+      }
+    }
+    return {gravity,speed,radius,events,conflicts,halfLength};
+  }
+  function stateAt(scene,t){
+    let a={time:0,x:0,y:0,vy:0,postVx:scene.speed};for(const e of scene.events){if(e.time>t)break;a=e;}
+    const dt=Math.max(0,t-a.time);return {x:a.x+a.postVx*dt,y:a.y+a.vy*dt+.5*scene.gravity*dt*dt,vx:a.postVx,vy:a.vy+scene.gravity*dt};
+  }

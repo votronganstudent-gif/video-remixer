@@ -1,0 +1,1274 @@
+{
+  "report": {
+    "events": 140,
+    "maxPositionErrorMeters": 7.741708397159387e-7,
+    "maxSurfaceErrorMeters": 3.941291737419306e-15,
+    "maxVelocityRuleError": 5.122689825691451e-15,
+    "maxSpinJump": 0,
+    "nonApproaching": [],
+    "energyIncreasing": [],
+    "note": "Numerical checks on planned 2D event states, not video frames or full collision certification."
+  },
+  "rows": [
+    {
+      "note": 1,
+      "positionError": 5.399610289592159e-7,
+      "surfaceError": 1.1102230246251565e-16,
+      "velocityRuleError": 1.790180836524724e-15,
+      "spinJump": 0,
+      "normalApproach": 2.7836937665776413,
+      "energyChange": -4.959328631093257
+    },
+    {
+      "note": 2,
+      "positionError": 7.251375032832253e-7,
+      "surfaceError": 1.6653345369377348e-16,
+      "velocityRuleError": 1.9860273225978185e-15,
+      "spinJump": 0,
+      "normalApproach": 6.63999255382413,
+      "energyChange": -28.217280713497548
+    },
+    {
+      "note": 3,
+      "positionError": 7.105491429068804e-7,
+      "surfaceError": 1.5265566588595902e-16,
+      "velocityRuleError": 3.3306690738754696e-15,
+      "spinJump": 0,
+      "normalApproach": 6.532967509446118,
+      "energyChange": -27.3149852668663
+    },
+    {
+      "note": 4,
+      "positionError": 5.661083941321683e-7,
+      "surfaceError": 1.5265566588595902e-16,
+      "velocityRuleError": 1.897149936107019e-15,
+      "spinJump": 0,
+      "normalApproach": 5.400404476315137,
+      "energyChange": -18.66519584499492
+    },
+    {
+      "note": 5,
+      "positionError": 4.6041919543227467e-7,
+      "surfaceError": 8.326672684688674e-17,
+      "velocityRuleError": 1.6011864169946886e-15,
+      "spinJump": 0,
+      "normalApproach": 4.3359859452473986,
+      "energyChange": -12.032495435125105
+    },
+    {
+      "note": 6,
+      "positionError": 4.061017555723757e-7,
+      "surfaceError": 2.7755575615628914e-17,
+      "velocityRuleError": 2.391493584112727e-15,
+      "spinJump": 0,
+      "normalApproach": 3.780355732258717,
+      "energyChange": -9.146297255949662
+    },
+    {
+      "note": 7,
+      "positionError": 3.7872307013146747e-7,
+      "surfaceError": 6.938893903907228e-17,
+      "velocityRuleError": 4.965068306494546e-16,
+      "spinJump": 0,
+      "normalApproach": 3.5000755685162535,
+      "energyChange": -7.8403385506076
+    },
+    {
+      "note": 8,
+      "positionError": 5.347858410079196e-7,
+      "surfaceError": 8.326672684688674e-17,
+      "velocityRuleError": 2.094764613337708e-15,
+      "spinJump": 0,
+      "normalApproach": 4.636004711613132,
+      "energyChange": -13.755225399103463
+    },
+    {
+      "note": 9,
+      "positionError": 6.342533652457702e-7,
+      "surfaceError": 1.3877787807814457e-17,
+      "velocityRuleError": 2.1556631856153973e-15,
+      "spinJump": 0,
+      "normalApproach": 5.702713115906498,
+      "energyChange": -20.813399604692485
+    },
+    {
+      "note": 10,
+      "positionError": 6.764261523712823e-7,
+      "surfaceError": 4.579669976578771e-16,
+      "velocityRuleError": 3.3306690738754696e-16,
+      "spinJump": 0,
+      "normalApproach": 6.151795030011057,
+      "energyChange": -24.220532538412
+    },
+    {
+      "note": 11,
+      "positionError": 6.948466942386441e-7,
+      "surfaceError": 1.3877787807814457e-17,
+      "velocityRuleError": 8.95090418262362e-16,
+      "spinJump": 0,
+      "normalApproach": 6.345826243049094,
+      "energyChange": -25.772486852461178
+    },
+    {
+      "note": 12,
+      "positionError": 5.532025092103728e-7,
+      "surfaceError": 1.8041124150158794e-16,
+      "velocityRuleError": 8.881784197001252e-16,
+      "spinJump": 0,
+      "normalApproach": 5.286064138812056,
+      "energyChange": -17.883183410966303
+    },
+    {
+      "note": 13,
+      "positionError": 4.5291602928977273e-7,
+      "surfaceError": 1.3877787807814457e-16,
+      "velocityRuleError": 1.790180836524724e-15,
+      "spinJump": 0,
+      "normalApproach": 4.2582623065219956,
+      "energyChange": -11.604990637533458
+    },
+    {
+      "note": 14,
+      "positionError": 4.0245365909953473e-7,
+      "surfaceError": 4.163336342344337e-16,
+      "velocityRuleError": 2.845724904160528e-15,
+      "spinJump": 0,
+      "normalApproach": 3.742892405697382,
+      "energyChange": -8.965915878801363
+    },
+    {
+      "note": 15,
+      "positionError": 3.769642942688278e-7,
+      "surfaceError": 2.7755575615628914e-16,
+      "velocityRuleError": 9.930136612989092e-16,
+      "spinJump": 0,
+      "normalApproach": 3.4818693458179295,
+      "energyChange": -7.758985050461808
+    },
+    {
+      "note": 16,
+      "positionError": 5.43715141144664e-7,
+      "surfaceError": 2.220446049250313e-16,
+      "velocityRuleError": 2.094764613337708e-15,
+      "spinJump": 0,
+      "normalApproach": 4.6998672257672744,
+      "energyChange": -14.136801241498478
+    },
+    {
+      "note": 17,
+      "positionError": 6.312443214722481e-7,
+      "surfaceError": 3.3306690738754696e-16,
+      "velocityRuleError": 2.9790409838967277e-15,
+      "spinJump": 0,
+      "normalApproach": 5.697700636552105,
+      "energyChange": -20.776827228010415
+    },
+    {
+      "note": 18,
+      "positionError": 6.733729646153112e-7,
+      "surfaceError": 1.1102230246251565e-16,
+      "velocityRuleError": 4.742874840267547e-15,
+      "spinJump": 0,
+      "normalApproach": 6.1195235316323044,
+      "energyChange": -23.967083682688965
+    },
+    {
+      "note": 19,
+      "positionError": 6.934903231785887e-7,
+      "surfaceError": 4.996003610813204e-16,
+      "velocityRuleError": 2.7217452008024307e-15,
+      "spinJump": 0,
+      "normalApproach": 6.331576160472788,
+      "energyChange": -25.656868272555094
+    },
+    {
+      "note": 20,
+      "positionError": 5.589628005803227e-7,
+      "surfaceError": 1.3877787807814457e-17,
+      "velocityRuleError": 2.391493584112727e-15,
+      "spinJump": 0,
+      "normalApproach": 5.328660539100582,
+      "energyChange": -18.172558810219332
+    },
+    {
+      "note": 21,
+      "positionError": 4.5662177460477686e-7,
+      "surfaceError": 1.6653345369377348e-16,
+      "velocityRuleError": 1.336885555457667e-15,
+      "spinJump": 0,
+      "normalApproach": 4.2974467371759575,
+      "energyChange": -11.819551013673149
+    },
+    {
+      "note": 22,
+      "positionError": 3.962200958914501e-7,
+      "surfaceError": 5.828670879282072e-16,
+      "velocityRuleError": 4.577566798522237e-16,
+      "spinJump": 0,
+      "normalApproach": 3.6997837761385304,
+      "energyChange": -8.76057599371385
+    },
+    {
+      "note": 23,
+      "positionError": 3.7313572091788826e-7,
+      "surfaceError": 1.249000902703301e-16,
+      "velocityRuleError": 9.930136612989092e-16,
+      "spinJump": 0,
+      "normalApproach": 3.440245960337978,
+      "energyChange": -7.574587051277935
+    },
+    {
+      "note": 24,
+      "positionError": 5.424451794594287e-7,
+      "surfaceError": 6.522560269672795e-16,
+      "velocityRuleError": 2.0380985511143445e-15,
+      "spinJump": 0,
+      "normalApproach": 4.685179930150817,
+      "energyChange": -14.048583025848325
+    },
+    {
+      "note": 25,
+      "positionError": 6.393576796434461e-7,
+      "surfaceError": 8.187894806610529e-16,
+      "velocityRuleError": 1.1102230246251565e-16,
+      "spinJump": 0,
+      "normalApproach": 5.757489016702303,
+      "energyChange": -21.2151550575665
+    },
+    {
+      "note": 26,
+      "positionError": 5.244327406875814e-7,
+      "surfaceError": 2.498001805406602e-16,
+      "velocityRuleError": 1.8610729195778454e-15,
+      "spinJump": 0,
+      "normalApproach": 4.997344444023539,
+      "energyChange": -15.983008955016283
+    },
+    {
+      "note": 27,
+      "positionError": 4.377626251148495e-7,
+      "surfaceError": 4.163336342344337e-16,
+      "velocityRuleError": 1.047382306668854e-15,
+      "spinJump": 0,
+      "normalApproach": 4.104075562115151,
+      "energyChange": -10.779799180512516
+    },
+    {
+      "note": 28,
+      "positionError": 5.666611737670019e-7,
+      "surfaceError": 8.465450562766819e-16,
+      "velocityRuleError": 9.485749680535094e-16,
+      "spinJump": 0,
+      "normalApproach": 4.961390831068685,
+      "energyChange": -15.753855346311957
+    },
+    {
+      "note": 29,
+      "positionError": 6.486245498882998e-7,
+      "surfaceError": 1.8041124150158794e-16,
+      "velocityRuleError": 3.834691684006085e-15,
+      "spinJump": 0,
+      "normalApproach": 5.856612250293447,
+      "energyChange": -21.951940512183846
+    },
+    {
+      "note": 30,
+      "positionError": 6.833750512622397e-7,
+      "surfaceError": 9.020562075079397e-16,
+      "velocityRuleError": 3.4684476073050944e-15,
+      "spinJump": 0,
+      "normalApproach": 6.832294356596931,
+      "energyChange": -29.875357552119212
+    },
+    {
+      "note": 31,
+      "positionError": 4.0829825166037106e-7,
+      "surfaceError": 6.800116025829084e-16,
+      "velocityRuleError": 4.965068306494546e-16,
+      "spinJump": 0,
+      "normalApproach": 3.536879222874667,
+      "energyChange": -8.006089367809611
+    },
+    {
+      "note": 32,
+      "positionError": 5.698645945029182e-7,
+      "surfaceError": 6.800116025829084e-16,
+      "velocityRuleError": 1.6011864169946886e-15,
+      "spinJump": 0,
+      "normalApproach": 4.997392082247228,
+      "energyChange": -15.983313679172664
+    },
+    {
+      "note": 33,
+      "positionError": 6.506585336460286e-7,
+      "surfaceError": 2.0816681711721685e-16,
+      "velocityRuleError": 3.923660740106592e-15,
+      "spinJump": 0,
+      "normalApproach": 5.875903804986924,
+      "energyChange": -22.09679713629429
+    },
+    {
+      "note": 34,
+      "positionError": 5.303965882169414e-7,
+      "surfaceError": 1.1102230246251565e-16,
+      "velocityRuleError": 9.930136612989092e-16,
+      "spinJump": 0,
+      "normalApproach": 5.0572438838509335,
+      "energyChange": -16.368458048478512
+    },
+    {
+      "note": 35,
+      "positionError": 4.402534526019914e-7,
+      "surfaceError": 5.551115123125783e-16,
+      "velocityRuleError": 9.485749680535094e-16,
+      "spinJump": 0,
+      "normalApproach": 4.131048759494713,
+      "energyChange": -10.921960866126597
+    },
+    {
+      "note": 36,
+      "positionError": 3.960179974725562e-7,
+      "surfaceError": 2.498001805406602e-16,
+      "velocityRuleError": 1.1102230246251565e-16,
+      "spinJump": 0,
+      "normalApproach": 3.676707066658314,
+      "energyChange": -8.651631906569717
+    },
+    {
+      "note": 37,
+      "positionError": 3.73876470780093e-7,
+      "surfaceError": 2.7755575615628914e-17,
+      "velocityRuleError": 1.3506446028928517e-15,
+      "spinJump": 0,
+      "normalApproach": 3.449875724733242,
+      "energyChange": -7.617051210306378
+    },
+    {
+      "note": 38,
+      "positionError": 5.43478057275707e-7,
+      "surfaceError": 6.661338147750939e-16,
+      "velocityRuleError": 2.094764613337708e-15,
+      "spinJump": 0,
+      "normalApproach": 4.693521498457037,
+      "energyChange": -14.098652196146173
+    },
+    {
+      "note": 39,
+      "positionError": 6.305861197764533e-7,
+      "surfaceError": 1.5404344466674047e-15,
+      "velocityRuleError": 3.030319120957121e-15,
+      "spinJump": 0,
+      "normalApproach": 5.693097949114829,
+      "energyChange": -20.743273125257897
+    },
+    {
+      "note": 40,
+      "positionError": 6.729323981807338e-7,
+      "surfaceError": 2.914335439641036e-16,
+      "velocityRuleError": 2.886579864025407e-15,
+      "spinJump": 0,
+      "normalApproach": 6.114864100047768,
+      "energyChange": -23.930600295713926
+    },
+    {
+      "note": 41,
+      "positionError": 6.932948767257544e-7,
+      "surfaceError": 9.159339953157541e-16,
+      "velocityRuleError": 1.336885555457667e-15,
+      "spinJump": 0,
+      "normalApproach": 6.329522361473773,
+      "energyChange": -25.64022612761378
+    },
+    {
+      "note": 42,
+      "positionError": 5.588606373155442e-7,
+      "surfaceError": 8.049116928532385e-16,
+      "velocityRuleError": 2.2452871135843694e-15,
+      "spinJump": 0,
+      "normalApproach": 5.327634588930451,
+      "energyChange": -18.165561800427604
+    },
+    {
+      "note": 43,
+      "positionError": 4.5718725077539827e-7,
+      "surfaceError": 8.326672684688674e-16,
+      "velocityRuleError": 2.318213734067276e-15,
+      "spinJump": 0,
+      "normalApproach": 4.301648752470222,
+      "energyChange": -11.842676473362316
+    },
+    {
+      "note": 44,
+      "positionError": 3.966292609082456e-7,
+      "surfaceError": 2.220446049250313e-16,
+      "velocityRuleError": 1.3732700395566711e-15,
+      "spinJump": 0,
+      "normalApproach": 3.7039696603919396,
+      "energyChange": -8.780410396866543
+    },
+    {
+      "note": 45,
+      "positionError": 3.726247682208458e-7,
+      "surfaceError": 4.163336342344337e-16,
+      "velocityRuleError": 1.1102230246251565e-16,
+      "spinJump": 0,
+      "normalApproach": 3.436895456297605,
+      "energyChange": -7.559840241612242
+    },
+    {
+      "note": 46,
+      "positionError": 5.421558022726335e-7,
+      "surfaceError": 2.7755575615628914e-16,
+      "velocityRuleError": 2.085919684541963e-15,
+      "spinJump": 0,
+      "normalApproach": 4.681829682448043,
+      "energyChange": -14.02849867228899
+    },
+    {
+      "note": 47,
+      "positionError": 6.400342778068446e-7,
+      "surfaceError": 1.5959455978986625e-15,
+      "velocityRuleError": 2.1556631856153973e-15,
+      "spinJump": 0,
+      "normalApproach": 5.762255422063175,
+      "energyChange": -21.250296031421748
+    },
+    {
+      "note": 48,
+      "positionError": 6.700735178957968e-7,
+      "surfaceError": 5.551115123125783e-17,
+      "velocityRuleError": 1.2560739669470201e-15,
+      "spinJump": 0,
+      "normalApproach": 6.111481903807654,
+      "energyChange": -23.904135078763797
+    },
+    {
+      "note": 49,
+      "positionError": 6.902251533255851e-7,
+      "surfaceError": 3.3306690738754696e-16,
+      "velocityRuleError": 2.220446049250313e-16,
+      "spinJump": 0,
+      "normalApproach": 6.297248674839304,
+      "energyChange": -25.379418158569845
+    },
+    {
+      "note": 50,
+      "positionError": 5.572574972320476e-7,
+      "surfaceError": 3.0531133177191805e-16,
+      "velocityRuleError": 1.3506446028928517e-15,
+      "spinJump": 0,
+      "normalApproach": 5.3115333634839565,
+      "energyChange": -18.055927469698034
+    },
+    {
+      "note": 51,
+      "positionError": 4.5633758646470986e-7,
+      "surfaceError": 1.0408340855860843e-15,
+      "velocityRuleError": 6.280369834735101e-16,
+      "spinJump": 0,
+      "normalApproach": 4.293020359870716,
+      "energyChange": -11.795215238569275
+    },
+    {
+      "note": 52,
+      "positionError": 4.034978022021831e-7,
+      "surfaceError": 3.3306690738754696e-16,
+      "velocityRuleError": 4.577566798522237e-16,
+      "spinJump": 0,
+      "normalApproach": 3.7553828646650116,
+      "energyChange": -9.025856294540535
+    },
+    {
+      "note": 53,
+      "positionError": 3.780385322132481e-7,
+      "surfaceError": 7.494005416219807e-16,
+      "velocityRuleError": 4.440892098500626e-16,
+      "spinJump": 0,
+      "normalApproach": 3.4910758302452694,
+      "energyChange": -7.8000706896145235
+    },
+    {
+      "note": 54,
+      "positionError": 5.337749610214598e-7,
+      "surfaceError": 1.6792123247455493e-15,
+      "velocityRuleError": 1.047382306668854e-15,
+      "spinJump": 0,
+      "normalApproach": 4.627896683144322,
+      "energyChange": -13.707153734309266
+    },
+    {
+      "note": 55,
+      "positionError": 6.336742948824342e-7,
+      "surfaceError": 9.992007221626409e-16,
+      "velocityRuleError": 3.8778423131653425e-15,
+      "spinJump": 0,
+      "normalApproach": 5.696490524730411,
+      "energyChange": -20.768002750939758
+    },
+    {
+      "note": 56,
+      "positionError": 5.282505770840102e-7,
+      "surfaceError": 6.38378239159465e-16,
+      "velocityRuleError": 3.204296758965566e-15,
+      "spinJump": 0,
+      "normalApproach": 5.019857166785165,
+      "energyChange": -16.12733822395161
+    },
+    {
+      "note": 57,
+      "positionError": 4.410657836734512e-7,
+      "surfaceError": 1.1379786002407855e-15,
+      "velocityRuleError": 1.4432899320127035e-15,
+      "spinJump": 0,
+      "normalApproach": 4.137721873616978,
+      "energyChange": -10.957275074181371
+    },
+    {
+      "note": 58,
+      "positionError": 5.6795161367035e-7,
+      "surfaceError": 1.096345236817342e-15,
+      "velocityRuleError": 1.3732700395566711e-15,
+      "spinJump": 0,
+      "normalApproach": 4.975906494056666,
+      "energyChange": -15.846173080061
+    },
+    {
+      "note": 59,
+      "positionError": 6.398560958129099e-7,
+      "surfaceError": 2.7755575615628914e-16,
+      "velocityRuleError": 2.7012892057857034e-15,
+      "spinJump": 0,
+      "normalApproach": 5.791878770953311,
+      "energyChange": -21.469350206348565
+    },
+    {
+      "note": 60,
+      "positionError": 6.776930419531985e-7,
+      "surfaceError": 2.6367796834847468e-15,
+      "velocityRuleError": 4.440892098500626e-16,
+      "spinJump": 0,
+      "normalApproach": 6.775815283891323,
+      "energyChange": -29.383470567305753
+    },
+    {
+      "note": 61,
+      "positionError": 4.101928988517055e-7,
+      "surfaceError": 4.163336342344337e-17,
+      "velocityRuleError": 4.965068306494546e-16,
+      "spinJump": 0,
+      "normalApproach": 3.5506270476584154,
+      "energyChange": -8.068449556200648
+    },
+    {
+      "note": 62,
+      "positionError": 5.709156024011537e-7,
+      "surfaceError": 2.220446049250313e-16,
+      "velocityRuleError": 8.881784197001252e-16,
+      "spinJump": 0,
+      "normalApproach": 5.704223192200496,
+      "energyChange": -20.824423824920345
+    },
+    {
+      "note": 63,
+      "positionError": 4.5653623837345026e-7,
+      "surfaceError": 1.8735013540549517e-15,
+      "velocityRuleError": 2.220446049250313e-16,
+      "spinJump": 0,
+      "normalApproach": 3.9058825535763217,
+      "energyChange": -9.76378785429241
+    },
+    {
+      "note": 64,
+      "positionError": 5.96277729808297e-7,
+      "surfaceError": 1.1518563880486e-15,
+      "velocityRuleError": 1.2560739669470201e-15,
+      "spinJump": 0,
+      "normalApproach": 5.961016073759123,
+      "energyChange": -22.74157608423336
+    },
+    {
+      "note": 65,
+      "positionError": 4.507311232603952e-7,
+      "surfaceError": 3.3306690738754696e-16,
+      "velocityRuleError": 1.1102230246251565e-16,
+      "spinJump": 0,
+      "normalApproach": 3.8560619573456574,
+      "energyChange": -9.516296844088586
+    },
+    {
+      "note": 66,
+      "positionError": 5.834641145052268e-7,
+      "surfaceError": 1.4849232954361469e-15,
+      "velocityRuleError": 1.336885555457667e-15,
+      "spinJump": 0,
+      "normalApproach": 5.183928974234837,
+      "energyChange": -17.198796550343317
+    },
+    {
+      "note": 67,
+      "positionError": 6.53939005108012e-7,
+      "surfaceError": 1.0685896612017132e-15,
+      "velocityRuleError": 8.881784197001252e-16,
+      "spinJump": 0,
+      "normalApproach": 5.91089097676637,
+      "energyChange": -22.360724569099588
+    },
+    {
+      "note": 68,
+      "positionError": 6.850949790315972e-7,
+      "surfaceError": 1.8596235662471372e-15,
+      "velocityRuleError": 2.9790409838967277e-15,
+      "spinJump": 0,
+      "normalApproach": 6.849282483683869,
+      "energyChange": -30.02410914643114
+    },
+    {
+      "note": 69,
+      "positionError": 7.314110614131618e-7,
+      "surfaceError": 2.3592239273284576e-16,
+      "velocityRuleError": 2.220446049250313e-16,
+      "spinJump": 0,
+      "normalApproach": 5.974624462247019,
+      "energyChange": -22.845527977523503
+    },
+    {
+      "note": 70,
+      "positionError": 7.677712686060694e-7,
+      "surfaceError": 2.220446049250313e-16,
+      "velocityRuleError": 9.930136612989092e-16,
+      "spinJump": 0,
+      "normalApproach": 7.105022782518269,
+      "energyChange": -32.308063193666335
+    },
+    {
+      "note": 71,
+      "positionError": 7.367963132355711e-7,
+      "surfaceError": 1.0130785099704553e-15,
+      "velocityRuleError": 1.1102230246251565e-15,
+      "spinJump": 0,
+      "normalApproach": 6.78405158385304,
+      "energyChange": -29.45494777112254
+    },
+    {
+      "note": 72,
+      "positionError": 7.143821266780944e-7,
+      "surfaceError": 2.4702462297909733e-15,
+      "velocityRuleError": 1.8610729195778454e-15,
+      "spinJump": 0,
+      "normalApproach": 6.572863085918978,
+      "energyChange": -27.64961865359126
+    },
+    {
+      "note": 73,
+      "positionError": 7.104143847385255e-7,
+      "surfaceError": 2.1788126858268697e-15,
+      "velocityRuleError": 1.4217791915866692e-15,
+      "spinJump": 0,
+      "normalApproach": 6.508994993692216,
+      "energyChange": -27.11489012986261
+    },
+    {
+      "note": 74,
+      "positionError": 7.014308995519651e-7,
+      "surfaceError": 8.743006318923108e-16,
+      "velocityRuleError": 2.220446049250313e-16,
+      "spinJump": 0,
+      "normalApproach": 6.439963204180328,
+      "energyChange": -26.542800685565798
+    },
+    {
+      "note": 75,
+      "positionError": 7.043504147116447e-7,
+      "surfaceError": 2.636779683484747e-16,
+      "velocityRuleError": 2.7465400791133423e-15,
+      "spinJump": 0,
+      "normalApproach": 6.445519129223728,
+      "energyChange": -26.58861878092096
+    },
+    {
+      "note": 76,
+      "positionError": 5.646555075623618e-7,
+      "surfaceError": 1.1934897514720433e-15,
+      "velocityRuleError": 8.881784197001252e-16,
+      "spinJump": 0,
+      "normalApproach": 5.385819815078203,
+      "energyChange": -18.564515251512965
+    },
+    {
+      "note": 77,
+      "positionError": 4.602632148436931e-7,
+      "surfaceError": 9.853229343548264e-16,
+      "velocityRuleError": 3.66205343881779e-15,
+      "spinJump": 0,
+      "normalApproach": 4.332875203231458,
+      "energyChange": -12.01523681713795
+    },
+    {
+      "note": 78,
+      "positionError": 5.755435904618245e-7,
+      "surfaceError": 1.3877787807814457e-17,
+      "velocityRuleError": 2.220446049250313e-15,
+      "spinJump": 0,
+      "normalApproach": 5.060950022058792,
+      "energyChange": -16.392457680497206
+    },
+    {
+      "note": 79,
+      "positionError": 6.52129631005889e-7,
+      "surfaceError": 7.355227538141662e-16,
+      "velocityRuleError": 5.122689825691451e-15,
+      "spinJump": 0,
+      "normalApproach": 5.894001786652472,
+      "energyChange": -22.233124519080025
+    },
+    {
+      "note": 80,
+      "positionError": 6.759397532275903e-7,
+      "surfaceError": 4.163336342344337e-17,
+      "velocityRuleError": 1.831026719408895e-15,
+      "spinJump": 0,
+      "normalApproach": 6.757196757528462,
+      "energyChange": -29.222213132770026
+    },
+    {
+      "note": 81,
+      "positionError": 4.391250345087707e-7,
+      "surfaceError": 2.706168622523819e-15,
+      "velocityRuleError": 1.4895204919483639e-15,
+      "spinJump": 0,
+      "normalApproach": 3.8796943725389466,
+      "energyChange": -9.633298191558637
+    },
+    {
+      "note": 82,
+      "positionError": 5.8087404195075e-7,
+      "surfaceError": 2.0816681711721685e-15,
+      "velocityRuleError": 1.8610729195778454e-15,
+      "spinJump": 0,
+      "normalApproach": 5.120318010046748,
+      "energyChange": -16.77930017536582
+    },
+    {
+      "note": 83,
+      "positionError": 6.457977550285569e-7,
+      "surfaceError": 2.3592239273284576e-16,
+      "velocityRuleError": 1.8610729195778454e-15,
+      "spinJump": 0,
+      "normalApproach": 5.852668582777296,
+      "energyChange": -21.922386905490196
+    },
+    {
+      "note": 84,
+      "positionError": 5.317953347193013e-7,
+      "surfaceError": 1.762479051592436e-15,
+      "velocityRuleError": 3.794299872214038e-15,
+      "spinJump": 0,
+      "normalApproach": 5.056878530757304,
+      "energyChange": -16.366093103893846
+    },
+    {
+      "note": 85,
+      "positionError": 4.4281111118691734e-7,
+      "surfaceError": 1.6930901125533637e-15,
+      "velocityRuleError": 2.220446049250313e-16,
+      "spinJump": 0,
+      "normalApproach": 4.155491575476951,
+      "energyChange": -11.051590549670351
+    },
+    {
+      "note": 86,
+      "positionError": 3.967321511213471e-7,
+      "surfaceError": 7.216449660063518e-16,
+      "velocityRuleError": 1.047382306668854e-15,
+      "spinJump": 0,
+      "normalApproach": 3.685858321905874,
+      "energyChange": -8.694753004264182
+    },
+    {
+      "note": 87,
+      "positionError": 3.7479202102228936e-7,
+      "surfaceError": 1.3600232051658168e-15,
+      "velocityRuleError": 4.577566798522237e-16,
+      "spinJump": 0,
+      "normalApproach": 3.457428670623802,
+      "energyChange": -7.650440327968943
+    },
+    {
+      "note": 88,
+      "positionError": 5.334600311838974e-7,
+      "surfaceError": 9.71445146547012e-17,
+      "velocityRuleError": 1.1102230246251565e-16,
+      "spinJump": 0,
+      "normalApproach": 4.620764943442351,
+      "energyChange": -13.664939944029314
+    },
+    {
+      "note": 89,
+      "positionError": 6.337574417449208e-7,
+      "surfaceError": 2.831068712794149e-15,
+      "velocityRuleError": 2.220446049250313e-15,
+      "spinJump": 0,
+      "normalApproach": 5.697384046262691,
+      "energyChange": -20.77451838118953
+    },
+    {
+      "note": 90,
+      "positionError": 5.277268809757521e-7,
+      "surfaceError": 5.828670879282072e-16,
+      "velocityRuleError": 1.807312143953211e-15,
+      "spinJump": 0,
+      "normalApproach": 5.015933206025576,
+      "energyChange": -16.10213499347841
+    },
+    {
+      "note": 91,
+      "positionError": 4.406812835378564e-7,
+      "surfaceError": 1.1518563880486e-15,
+      "velocityRuleError": 2.7465400791133423e-15,
+      "spinJump": 0,
+      "normalApproach": 4.1338064014746285,
+      "energyChange": -10.93654743351847
+    },
+    {
+      "note": 92,
+      "positionError": 5.67801157859804e-7,
+      "surfaceError": 3.2335245592207684e-15,
+      "velocityRuleError": 2.220446049250313e-15,
+      "spinJump": 0,
+      "normalApproach": 4.97421500338967,
+      "energyChange": -15.835401535966005
+    },
+    {
+      "note": 93,
+      "positionError": 4.891806196445627e-7,
+      "surfaceError": 8.604228440844963e-16,
+      "velocityRuleError": 4.577566798522237e-16,
+      "spinJump": 0,
+      "normalApproach": 4.642664520393743,
+      "energyChange": -13.794773663310638
+    },
+    {
+      "note": 94,
+      "positionError": 4.1947646321439286e-7,
+      "surfaceError": 7.355227538141662e-16,
+      "velocityRuleError": 4.577566798522237e-16,
+      "spinJump": 0,
+      "normalApproach": 3.9173969163807767,
+      "energyChange": -9.821439104300559
+    },
+    {
+      "note": 95,
+      "positionError": 3.8522098467630533e-7,
+      "surfaceError": 2.8171909249863347e-15,
+      "velocityRuleError": 1.3506446028928517e-15,
+      "spinJump": 0,
+      "normalApproach": 3.5672383404182275,
+      "energyChange": -8.144121201503864
+    },
+    {
+      "note": 96,
+      "positionError": 3.693182728904834e-7,
+      "surfaceError": 4.3021142204224816e-16,
+      "velocityRuleError": 1.4895204919483639e-15,
+      "spinJump": 0,
+      "normalApproach": 3.400598566947609,
+      "energyChange": -7.401005192656725
+    },
+    {
+      "note": 97,
+      "positionError": 5.410817491884356e-7,
+      "surfaceError": 3.733124920302089e-15,
+      "velocityRuleError": 2.7577367830154345e-15,
+      "spinJump": 0,
+      "normalApproach": 4.669383333834695,
+      "energyChange": -13.954010059707649
+    },
+    {
+      "note": 98,
+      "positionError": 6.302533288510989e-7,
+      "surfaceError": 1.817990202823694e-15,
+      "velocityRuleError": 4.440892098500626e-16,
+      "spinJump": 0,
+      "normalApproach": 5.687113817022414,
+      "energyChange": -20.69968868337104
+    },
+    {
+      "note": 99,
+      "positionError": 6.729468657754391e-7,
+      "surfaceError": 2.4841240175987878e-15,
+      "velocityRuleError": 2.094764613337708e-15,
+      "spinJump": 0,
+      "normalApproach": 6.11501701588618,
+      "energyChange": -23.931797186929614
+    },
+    {
+      "note": 100,
+      "positionError": 6.933013046912058e-7,
+      "surfaceError": 7.632783294297951e-16,
+      "velocityRuleError": 8.881784197001252e-16,
+      "spinJump": 0,
+      "normalApproach": 6.329589749456913,
+      "energyChange": -25.64077209371522
+    },
+    {
+      "note": 101,
+      "positionError": 5.58863995974278e-7,
+      "surfaceError": 1.734723475976807e-15,
+      "velocityRuleError": 4.440892098500626e-16,
+      "spinJump": 0,
+      "normalApproach": 5.327668249286778,
+      "energyChange": -18.165791343653403
+    },
+    {
+      "note": 102,
+      "positionError": 4.5656933715433305e-7,
+      "surfaceError": 1.1102230246251565e-16,
+      "velocityRuleError": 7.108895957933346e-16,
+      "spinJump": 0,
+      "normalApproach": 4.296914462993852,
+      "energyChange": -11.816623297462879
+    },
+    {
+      "note": 103,
+      "positionError": 3.961934146799288e-7,
+      "surfaceError": 3.0531133177191805e-16,
+      "velocityRuleError": 1.4043333874306805e-15,
+      "spinJump": 0,
+      "normalApproach": 3.699510830674997,
+      "energyChange": -8.759283447220229
+    },
+    {
+      "note": 104,
+      "positionError": 3.731228984584599e-7,
+      "surfaceError": 7.077671781985373e-16,
+      "velocityRuleError": 8.95090418262362e-16,
+      "spinJump": 0,
+      "normalApproach": 3.4401129062263927,
+      "energyChange": -7.5740011568546555
+    },
+    {
+      "note": 105,
+      "positionError": 5.424405988895653e-7,
+      "surfaceError": 3.1363800445660672e-15,
+      "velocityRuleError": 2.845724904160528e-15,
+      "spinJump": 0,
+      "normalApproach": 4.685126767697778,
+      "energyChange": -14.048264210814857
+    },
+    {
+      "note": 106,
+      "positionError": 6.39355984074787e-7,
+      "surfaceError": 4.163336342344337e-16,
+      "velocityRuleError": 2.9790409838967277e-15,
+      "spinJump": 0,
+      "normalApproach": 5.757470655176013,
+      "energyChange": -21.215019740936267
+    },
+    {
+      "note": 107,
+      "positionError": 5.244318749531585e-7,
+      "surfaceError": 9.71445146547012e-17,
+      "velocityRuleError": 0,
+      "spinJump": 0,
+      "normalApproach": 4.9973356822708315,
+      "energyChange": -15.98295290963026
+    },
+    {
+      "note": 108,
+      "positionError": 4.3776217881978674e-7,
+      "surfaceError": 5.412337245047638e-16,
+      "velocityRuleError": 1.1801832636420706e-15,
+      "spinJump": 0,
+      "normalApproach": 4.104070911716069,
+      "energyChange": -10.779774750972138
+    },
+    {
+      "note": 109,
+      "positionError": 5.66661001647214e-7,
+      "surfaceError": 2.3175905639050143e-15,
+      "velocityRuleError": 9.930136612989092e-16,
+      "spinJump": 0,
+      "normalApproach": 4.961388827877217,
+      "energyChange": -15.75384262488631
+    },
+    {
+      "note": 110,
+      "positionError": 6.486245020514925e-7,
+      "surfaceError": 3.039235529911366e-15,
+      "velocityRuleError": 3.2652638748082423e-15,
+      "spinJump": 0,
+      "normalApproach": 5.856611506251571,
+      "energyChange": -21.951934934501324
+    },
+    {
+      "note": 111,
+      "positionError": 6.826241030616824e-7,
+      "surfaceError": 2.5673907444456745e-15,
+      "velocityRuleError": 1.9860273225978185e-15,
+      "spinJump": 0,
+      "normalApproach": 6.824737043425567,
+      "energyChange": -29.809302855619293
+    },
+    {
+      "note": 112,
+      "positionError": 7.325245512118751e-7,
+      "surfaceError": 1.942890293094024e-16,
+      "velocityRuleError": 1.5543122344752192e-15,
+      "spinJump": 0,
+      "normalApproach": 5.883549091144674,
+      "energyChange": -22.154335941061976
+    },
+    {
+      "note": 113,
+      "positionError": 7.741708397159387e-7,
+      "surfaceError": 2.220446049250313e-15,
+      "velocityRuleError": 4.636427468134552e-15,
+      "spinJump": 0,
+      "normalApproach": 7.171107312802845,
+      "energyChange": -32.91185925871003
+    },
+    {
+      "note": 114,
+      "positionError": 6.077364249266244e-7,
+      "surfaceError": 7.632783294297951e-16,
+      "velocityRuleError": 3.204296758965566e-15,
+      "spinJump": 0,
+      "normalApproach": 5.804161026975467,
+      "energyChange": -21.560502545318972
+    },
+    {
+      "note": 115,
+      "positionError": 6.299663024456947e-7,
+      "surfaceError": 1.1934897514720433e-15,
+      "velocityRuleError": 9.930136612989092e-16,
+      "spinJump": 0,
+      "normalApproach": 5.686479205015326,
+      "energyChange": -20.695069279405907
+    },
+    {
+      "note": 116,
+      "positionError": 5.241190815760012e-7,
+      "surfaceError": 5.412337245047638e-16,
+      "velocityRuleError": 8.881784197001252e-16,
+      "spinJump": 0,
+      "normalApproach": 4.978255322441576,
+      "energyChange": -15.861136675467439
+    },
+    {
+      "note": 117,
+      "positionError": 6.018398866210925e-7,
+      "surfaceError": 1.7763568394002505e-15,
+      "velocityRuleError": 1.9860273225978185e-15,
+      "spinJump": 0,
+      "normalApproach": 5.351435380861197,
+      "energyChange": -18.328230806741143
+    },
+    {
+      "note": 118,
+      "positionError": 6.544028756932801e-7,
+      "surfaceError": 2.9282132274488504e-15,
+      "velocityRuleError": 2.7217452008024307e-15,
+      "spinJump": 0,
+      "normalApproach": 5.943883518312338,
+      "energyChange": -22.611040818729634
+    },
+    {
+      "note": 119,
+      "positionError": 5.430103459074778e-7,
+      "surfaceError": 1.2628786905111156e-15,
+      "velocityRuleError": 1.831026719408895e-15,
+      "spinJump": 0,
+      "normalApproach": 5.153543976311472,
+      "energyChange": -16.99776993009681
+    },
+    {
+      "note": 120,
+      "positionError": 4.426073789304721e-7,
+      "surfaceError": 1.5681900222830336e-15,
+      "velocityRuleError": 4.577566798522237e-16,
+      "spinJump": 0,
+      "normalApproach": 4.172015297246745,
+      "energyChange": -11.139655449894946
+    },
+    {
+      "note": 121,
+      "positionError": 5.674242655018858e-7,
+      "surfaceError": 2.886579864025407e-15,
+      "velocityRuleError": 2.482534153247273e-15,
+      "spinJump": 0,
+      "normalApproach": 4.969976804199604,
+      "energyChange": -15.808428437940545
+    },
+    {
+      "note": 122,
+      "positionError": 4.95979421471359e-7,
+      "surfaceError": 1.3877787807814457e-16,
+      "velocityRuleError": 9.155133597044475e-16,
+      "spinJump": 0,
+      "normalApproach": 4.694454809791209,
+      "energyChange": -14.104259815149966
+    },
+    {
+      "note": 123,
+      "positionError": 4.2367260721214423e-7,
+      "surfaceError": 1.970645868709653e-15,
+      "velocityRuleError": 1.9860273225978185e-15,
+      "spinJump": 0,
+      "normalApproach": 3.961967346192043,
+      "energyChange": -10.046198561466896
+    },
+    {
+      "note": 124,
+      "positionError": 3.8783920192319743e-7,
+      "surfaceError": 1.1657341758564144e-15,
+      "velocityRuleError": 4.577566798522237e-16,
+      "spinJump": 0,
+      "normalApproach": 3.5924049485504597,
+      "energyChange": -8.259438921196692
+    },
+    {
+      "note": 125,
+      "positionError": 3.62243280179506e-7,
+      "surfaceError": 1.1518563880486e-15,
+      "velocityRuleError": 9.930136612989092e-16,
+      "spinJump": 0,
+      "normalApproach": 3.3504787472051083,
+      "energyChange": -7.184453014702796
+    },
+    {
+      "note": 126,
+      "positionError": 5.373113718777195e-7,
+      "surfaceError": 1.762479051592436e-15,
+      "velocityRuleError": 1.6011864169946886e-15,
+      "spinJump": 0,
+      "normalApproach": 4.625542842347284,
+      "energyChange": -13.693213815289731
+    },
+    {
+      "note": 127,
+      "positionError": 6.374544911540635e-7,
+      "surfaceError": 2.8449465006019636e-15,
+      "velocityRuleError": 1.8610729195778454e-15,
+      "spinJump": 0,
+      "normalApproach": 5.737080540878276,
+      "energyChange": -21.06501960481547
+    },
+    {
+      "note": 128,
+      "positionError": 6.777991845490605e-7,
+      "surfaceError": 1.304512053934559e-15,
+      "velocityRuleError": 1.9860273225978185e-15,
+      "spinJump": 0,
+      "normalApproach": 6.166296787318739,
+      "energyChange": -24.334858284350336
+    },
+    {
+      "note": 129,
+      "positionError": 5.442620504321143e-7,
+      "surfaceError": 7.494005416219807e-16,
+      "velocityRuleError": 3.179194921382489e-15,
+      "spinJump": 0,
+      "normalApproach": 5.196403788449017,
+      "energyChange": -17.281671892868662
+    },
+    {
+      "note": 130,
+      "positionError": 4.4818647628622717e-7,
+      "surfaceError": 1.817990202823694e-15,
+      "velocityRuleError": 6.280369834735101e-16,
+      "spinJump": 0,
+      "normalApproach": 4.21018381417927,
+      "energyChange": -11.344414559473346
+    },
+    {
+      "note": 131,
+      "positionError": 4.0008897413381555e-7,
+      "surfaceError": 1.942890293094024e-15,
+      "velocityRuleError": 1.9860273225978185e-15,
+      "spinJump": 0,
+      "normalApproach": 3.718588114647715,
+      "energyChange": -8.849854442495523
+    },
+    {
+      "note": 132,
+      "positionError": 3.75827484260552e-7,
+      "surfaceError": 1.0130785099704553e-15,
+      "velocityRuleError": 1.1102230246251565e-16,
+      "spinJump": 0,
+      "normalApproach": 3.470095091544077,
+      "energyChange": -7.70659836438931
+    },
+    {
+      "note": 133,
+      "positionError": 3.649008112492213e-7,
+      "surfaceError": 1.429412144204889e-15,
+      "velocityRuleError": 0,
+      "spinJump": 0,
+      "normalApproach": 3.3546382338938594,
+      "energyChange": -7.202302515393609
+    },
+    {
+      "note": 134,
+      "positionError": 3.592379818208154e-7,
+      "surfaceError": 3.011479954295737e-15,
+      "velocityRuleError": 1.9860273225978185e-15,
+      "spinJump": 0,
+      "normalApproach": 3.2976401982363015,
+      "energyChange": -6.959635761295328
+    },
+    {
+      "note": 135,
+      "positionError": 5.277678558731925e-7,
+      "surfaceError": 3.941291737419306e-15,
+      "velocityRuleError": 6.280369834735101e-16,
+      "spinJump": 0,
+      "normalApproach": 4.555029197324931,
+      "energyChange": -13.27890623262887
+    },
+    {
+      "note": 136,
+      "positionError": 6.316453158196224e-7,
+      "surfaceError": 2.1371793224034263e-15,
+      "velocityRuleError": 2.220446049250313e-15,
+      "spinJump": 0,
+      "normalApproach": 5.674673981618253,
+      "energyChange": -20.60923187049932
+    },
+    {
+      "note": 137,
+      "positionError": 6.753108114543836e-7,
+      "surfaceError": 1.5543122344752192e-15,
+      "velocityRuleError": 4.440892098500626e-16,
+      "spinJump": 0,
+      "normalApproach": 6.140009893048381,
+      "energyChange": -24.127821751508485
+    },
+    {
+      "note": 138,
+      "positionError": 6.950932799071924e-7,
+      "surfaceError": 2.7200464103316335e-15,
+      "velocityRuleError": 1.9860273225978185e-15,
+      "spinJump": 0,
+      "normalApproach": 6.346253087391032,
+      "energyChange": -25.775954079500927
+    },
+    {
+      "note": 139,
+      "positionError": 6.945715211940575e-7,
+      "surfaceError": 8.187894806610529e-16,
+      "velocityRuleError": 3.1421469200065623e-15,
+      "spinJump": 0,
+      "normalApproach": 6.368346440319087,
+      "energyChange": -25.955735285711864
+    },
+    {
+      "note": 140,
+      "positionError": 7.012333402233462e-7,
+      "surfaceError": 1.6237011735142914e-15,
+      "velocityRuleError": 1.4217791915866692e-15,
+      "spinJump": 0,
+      "normalApproach": 6.412850456109211,
+      "energyChange": -26.319776622348872
+    }
+  ]
+}

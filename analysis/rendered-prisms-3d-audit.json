@@ -1,0 +1,11 @@
+{
+  "flights": 148,
+  "keys": 140,
+  "railPrisms": 406,
+  "keySweeps": 20720,
+  "railSweeps": 60088,
+  "unexpectedBallisticContacts": 0,
+  "findings": [],
+  "overlappingKeyPairs": [],
+  "warning": "Exact sphere-vs-static-extruded-prism reduction for fixed-z ballistic segments; numerical root tolerance applies. Expected rail joins within 2 ms are excluded. Guided phases use conservative planar bounds; track curvature follows rendered chords; no general 3D free-body dynamics."
+}

@@ -1,0 +1,1 @@
+﻿const fs=require('fs');let s=fs.readFileSync('analysis/save-precise-buffer.cjs','utf8').replaceAll('output/music-ball-precise.webm','output/music-ball-contact-frames.webm').replaceAll('output/music-ball-precise-frame-audit.csv','output/music-ball-contact-frames.csv');fs.writeFileSync('analysis/save-contact-frames.cjs',s);

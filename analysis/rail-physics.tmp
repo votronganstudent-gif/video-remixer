@@ -1,0 +1,9 @@
+﻿  // Solid sphere rolls without slipping up a straight launch rail. Time is
+  // measured relative to the moment it leaves the rail (t = 0).
+  function launchRailState(scene,t){
+    if(scene.mode!=='bouncing'||!Number.isFinite(t)||t>0)throw Error('Thời điểm ray phóng không hợp lệ.');
+    const v=scene.speed,tx=scene.initial.vx/v,ty=scene.initial.vy/v;
+    const tangentialAcceleration=(5/7)*scene.gravity*ty;
+    const distance=v*t+.5*tangentialAcceleration*t*t,speed=v+tangentialAcceleration*t;
+    return {x:tx*distance,y:ty*distance,vx:tx*speed,vy:ty*speed,angularVelocity:speed/scene.radius,distance,tx,ty};
+  }

@@ -1,0 +1,9 @@
+﻿const fs=require('fs');let f='scene-app.js',s=fs.readFileSync(f,'utf8');s=s.replace("$('audit').textContent='';}","$('audit').textContent='';$('audio-audit').textContent='';}");s=s.replace('let recorder,stream,sources=[];', 'let recorder,stream,sources=[],recordEpoch=0;');s=s.replace("recorder.start();}","recorder.start();recordEpoch=ac.currentTime;}");
+const old="const url=URL.createObjectURL(new Blob(chunks,{type:recorder.mimeType})),a=document.createElement('a');a.href=url;a.download='music-ball.webm';a.textContent='Tải video WebM';$('download').append(a);setStatus('Đã xuất xong.');";
+const next=`const blob=new Blob(chunks,{type:recorder.mimeType}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='music-ball.webm';a.textContent='Tải video WebM';$('download').append(a);setStatus('Đã xuất xong; đang đối chiếu âm thanh trong tệp…');
+      try{const encoded=await ac.decodeAudioData(await blob.arrayBuffer()),referenceStart=Math.min(audio.duration-.12,startOffset+.05),delta=referenceStart-startOffset,expected=start-recordEpoch+lead+scene.events[0].time+delta,comparison=SceneEngine.compareAudio(audio.getChannelData(0),audio.sampleRate,encoded.getChannelData(0),encoded.sampleRate,referenceStart,expected);
+        if(comparison.correlation<.45)$('audio-audit').textContent='Đã giải mã âm thanh WebM nhưng chưa tìm được tương quan đủ tin cậy với nhạc gốc; không thể kết luận độ lệch.';
+        else $('audio-audit').textContent='Âm thanh WebM: lệch '+(comparison.offset*1000).toFixed(1)+' ms so với lịch ghi dự kiến tại đoạn đầu (tương quan '+comparison.correlation.toFixed(2)+'). Đây là đo một đoạn âm thanh, chưa xác minh từng nốt hay frame video.';
+      }catch(err){$('audio-audit').textContent='Không kiểm chứng được âm thanh WebM: '+err.message;}
+      setStatus('Đã xuất xong.');`;
+if(!s.includes(old))throw Error('export marker missing');s=s.replace(old,next);fs.writeFileSync(f,s);
