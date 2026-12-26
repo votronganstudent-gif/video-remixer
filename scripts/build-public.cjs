@@ -42,6 +42,6 @@ if(missing.length){
 const headers=['/*','  Access-Control-Allow-Origin: *','','/basic-pitch.worker.js','  Cache-Control: public, max-age=31536000, immutable','','/concert-view.bundle.js','  Cache-Control: public, max-age=31536000, immutable',''].join('\n');
 fs.writeFileSync(path.join(out,'_headers'),headers);
 fs.writeFileSync(path.join(out,'robots.txt'),'User-agent: *\nAllow: /\n');
-fs.writeFileSync(path.join(out,'_redirects'),'/* /scene.html 200\n');
+
 console.log(`Đã đóng gói ${copied} tệp vào ${out}`);
 console.log('Deploy: kéo thả thư mục public/ lên Netlify Drop, hoặc Cloudflare Pages với thư mục xuất = public.');
