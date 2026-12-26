@@ -10,3 +10,5 @@ analysis/lead-review/
 analysis/npm-cache/
 analysis/uv-cache/
 *.cmd
+.DS_Store
+Thumbs.db
